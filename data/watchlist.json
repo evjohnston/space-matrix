@@ -113762,6 +113762,68 @@
       "first_seen": "2026-11-26",
       "status": "new",
       "in_matrix": ""
+    },
+    "fr-2026-24389": {
+      "key": "fr-2026-24389",
+      "source": "federal_register",
+      "document": "2026-24389",
+      "label": "Notice",
+      "title": "Name of Information Collection: Generic Clearance for NASA Citizen Science and Crowdsourcing Projects",
+      "agencies": [
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "NASA, as part of its continuing effort to reduce paperwork and respondent burden, under the Paperwork Reduction Act (PRA), invites the general public and other Federal agencies to take this opportunity to comment on proposed and/or continuing information collections.",
+      "latest_date": "2026-12-02",
+      "latest_text": "Notice of revision of a currently approved information collection.",
+      "comments_close": "2027-01-04",
+      "dockets": [
+        "NASA Document Number: 26-058"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24389/name-of-information-collection-generic-clearance-for-nasa-citizen-science-and-crowdsourcing-projects",
+      "score": 25,
+      "tier": "Low",
+      "reasons": [
+        [
+          35,
+          "Title mentions “nasa”"
+        ],
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          20,
+          "Abstract mentions “nasa”"
+        ]
+      ],
+      "first_seen": "2026-12-03",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24390": {
+      "key": "fr-2026-24390",
+      "source": "federal_register",
+      "document": "2026-24390",
+      "label": "Rule",
+      "title": "Air Plan Approval; Michigan; Redesignation of the Detroit, MI Area to Attainment of the 2015 Ozone Standards",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "summary": "The U.S. Environmental Protection Agency (EPA) is approving a request from the Michigan Department of Environment, Great Lakes, and Energy (EGLE) to redesignate the Detroit, Michigan area to attainment for the 2015 ozone National Ambient Air Quality Standards (NAAQS) because the request meets the statutory requirements for redesignation under the Clean Air Act (CAA). EGLE submitted this request on January 3, 2022, and submitted a supplement to this request on May 18, 2026. The EPA is also approving, as a revision to the Michigan State Implementation Plan (SIP), the State's updated maintenance plan for the 2015 ozone NAAQS through 2040 in the Detroit area, including motor vehicle emissions budgets for 2035 and 2040, for both volatile organic compounds (VOC) and oxides of nitrogen (NO<INF>X</INF>). The EPA is also finding these maintenance plan budgets adequate. Additionally, the EPA is adjusting the SIP submission and control measure implementation deadlines for certain Moderate requirements. Finally, the EPA is taking final agency action on an exceptional events request submitted by EGLE on April 15, 2026, and concurred on by the EPA on June 4, 2026.",
+      "latest_date": "2026-12-02",
+      "latest_text": "Final rule.",
+      "comments_close": "",
+      "dockets": [
+        "EPA-R05-OAR-2022-0004",
+        "FRL-13415-02-R5"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24390/air-plan-approval-michigan-redesignation-of-the-detroit-mi-area-to-attainment-of-the-2015-ozone",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-03",
+      "status": "new",
+      "in_matrix": ""
     }
   }
 }
