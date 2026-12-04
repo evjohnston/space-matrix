@@ -113824,6 +113824,289 @@
       "first_seen": "2026-12-03",
       "status": "new",
       "in_matrix": ""
+    },
+    "fr-2026-24475": {
+      "key": "fr-2026-24475",
+      "source": "federal_register",
+      "document": "2026-24475",
+      "label": "Notice",
+      "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; NMFS Alaska Region Vessel Monitoring System (VMS) Program",
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "summary": "The Department of Commerce, in accordance with the Paperwork Reduction Act of 1995 (PRA), invites the general public and other Federal agencies to comment on proposed, and continuing information collections, which helps us assess the impact of our information collection requirements and minimize the public's reporting burden. The purpose of this notice is to allow for 60 days of public comment preceding submission of the collection to OMB.",
+      "latest_date": "2026-12-03",
+      "latest_text": "Notice of information collection, request for comment.",
+      "comments_close": "2027-02-01",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24475/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-12-04",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24503": {
+      "key": "fr-2026-24503",
+      "source": "federal_register",
+      "document": "2026-24503",
+      "label": "Notice",
+      "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Vessel Monitoring System (VMS) Requirements in Pacific Islands Fisheries",
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "summary": "The Department of Commerce, in accordance with the Paperwork Reduction Act of 1995 (PRA), invites the general public and other Federal agencies to comment on proposed, and continuing information collections, which helps us assess the impact of our information collection requirements and minimize the public's reporting burden. The purpose of this notice is to allow for 60 days of public comment preceding submission of the collection to OMB.",
+      "latest_date": "2026-12-03",
+      "latest_text": "Notice of information collection, request for comment.",
+      "comments_close": "2027-02-01",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24503/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-12-04",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24570": {
+      "key": "fr-2026-24570",
+      "source": "federal_register",
+      "document": "2026-24570",
+      "label": "Rule",
+      "title": "Reforming the High-Cost Program for an All-IP Future, Connect America Fund: A National Broadband Plan for our Future High-Cost Universal Support",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "In this document, the Federal Communications Commission (the Commission) extends the support term for Alternative Connect America Cost Model (A-CAM) I carriers by two years, through December 31, 2028, aligning their support term with those of Revised A-CAM I and A-CAM II carriers. The extension applies to nine companies, at the holding- company level, and will result in the continued provision of approximately $8 million in annual high-cost support.",
+      "latest_date": "2026-12-03",
+      "latest_text": "Final rule.",
+      "comments_close": "",
+      "dockets": [
+        "WC Docket Nos. 26-96, 10-90",
+        "FCC 26-79",
+        "FR ID 379912"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24570/reforming-the-high-cost-program-for-an-all-ip-future-connect-america-fund-a-national-broadband-plan",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-04",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24588": {
+      "key": "fr-2026-24588",
+      "source": "federal_register",
+      "document": "2026-24588",
+      "label": "Notice",
+      "title": "Order Renewing Temporary Denial of Export Privileges; Siberian Airlines d/b/a S7 Airlines, 633104, Russia, Novosibirskaya obl., g. Ob. prospekt Mozzherina, d. 10 ofis 201",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "summary": "",
+      "latest_date": "2026-12-04",
+      "latest_text": "",
+      "comments_close": "",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24588/order-renewing-temporary-denial-of-export-privileges-siberian-airlines-dba-s7-airlines-633104-russia",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-04",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24597": {
+      "key": "fr-2026-24597",
+      "source": "federal_register",
+      "document": "2026-24597",
+      "label": "Notice",
+      "title": "Privacy Act of 1974; System of Records",
+      "agencies": [
+        "Housing and Urban Development Department"
+      ],
+      "summary": "Pursuant to the provisions of the Privacy Act of 1974, as amended, the Department of Housing and Urban Development (HUD), Office of Single Family Program Development, is issuing a public notice of its intent to modify the system of records for the Single Family Housing Enterprise Data Warehouse (SFHEDW). The purpose of these modifications is to update the authority for maintenance of the systems, purpose, categories of individuals, categories of records, routine uses, record source categories, and policies and practices for retrieval of records.",
+      "latest_date": "2026-12-04",
+      "latest_text": "Notice of a modified system of records.",
+      "comments_close": "2027-01-04",
+      "dockets": [
+        "Docket No. FR-7106-N-43"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24597/privacy-act-of-1974-system-of-records",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “privacy act”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-12-04",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24634": {
+      "key": "fr-2026-24634",
+      "source": "federal_register",
+      "document": "2026-24634",
+      "label": "Rule",
+      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "summary": "The FAA is adopting a new airworthiness directive (AD) for all The Boeing Company Model 777-200, -200LR, -300, and -300ER series airplanes. This AD was prompted by a report of corrosion found on a satellite communications (SATCOM) high gain antenna adapter plate. This AD requires repetitive inspections for corrosion of the SATCOM high gain antenna adapter plate and applicable on-condition actions. The FAA is issuing this AD to address the unsafe condition on these products.",
+      "latest_date": "2026-12-04",
+      "latest_text": "Final rule.",
+      "comments_close": "",
+      "dockets": [
+        "Docket No. FAA-2026-0741",
+        "Project Identifier AD-2025-00817-T",
+        "Amendment 39-23533",
+        "AD 2026-24-09"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24634/airworthiness-directives-the-boeing-company-airplanes",
+      "score": 28,
+      "tier": "Low",
+      "reasons": [
+        [
+          20,
+          "Abstract mentions “satellite”"
+        ],
+        [
+          8,
+          "Binding rulemaking (rule)"
+        ]
+      ],
+      "first_seen": "2026-12-04",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24643": {
+      "key": "fr-2026-24643",
+      "source": "federal_register",
+      "document": "2026-24643",
+      "label": "Proposed Rule",
+      "title": "Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
+      "agencies": [
+        "Agriculture Department",
+        "Food and Nutrition Administration"
+      ],
+      "summary": "This rulemaking proposes changes to align Child Nutrition Program requirements with the goals of the Dietary Guidelines for Americans, 2025-2030. Several provisions emphasize providing more whole foods, promoting protein foods, limiting highly processed foods, and simplifying Program requirements in the National School Lunch Program and School Breakfast Program. Some proposals update requirements in the Child and Adult Care Food Program and Summer Food Service Program. The U.S. Department of Agriculture expects to issue a final rule in time for State and local Program operators to plan for implementation of some provisions in mid-2027; others would be phased in. Severability. If any provision of such section promulgated through a final rule, \"Child Nutrition Programs: Aligning Program Requirements with the 2025-2030 Dietary Guidelines for Americans,\" is held to be invalid or unenforceable by its terms, or as applied to any person or circumstances, it shall be severable and not affect the remainder thereof.",
+      "latest_date": "2026-12-04",
+      "latest_text": "Proposed rule with request for comments.",
+      "comments_close": "2027-01-04",
+      "dockets": [
+        "FNA-2026-0859"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24643/proposed-rule-child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-04",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24654": {
+      "key": "fr-2026-24654",
+      "source": "federal_register",
+      "document": "2026-24654",
+      "label": "Notice",
+      "title": "Endangered Species; File No. 29912",
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "summary": "Notice is hereby given that the Maine Department of Marine Resources, 32 Blossom Lane, Augusta, ME 04333 (Responsible Party: Sean Ledwin), has applied in due form for a permit to take Atlantic sturgeon (Acipenser oxyrinchus) and shortnose sturgeon (A. brevirostrum) for purposes of scientific research.",
+      "latest_date": "2026-12-04",
+      "latest_text": "Notice; receipt of application.",
+      "comments_close": "2027-01-04",
+      "dockets": [
+        "RTID 0648-XG210"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24654/endangered-species-file-no-29912",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-04",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24671": {
+      "key": "fr-2026-24671",
+      "source": "federal_register",
+      "document": "2026-24671",
+      "label": "Notice",
+      "title": "Foreign-Trade Zone (FTZ) 64, Notification of Proposed Production Activity; Sandvik Mining and Construction USA, LLC; (Rotary Drill Rigs); Alachua, Florida",
+      "agencies": [
+        "Commerce Department",
+        "Foreign-Trade Zones Board"
+      ],
+      "summary": "",
+      "latest_date": "2026-12-04",
+      "latest_text": "",
+      "comments_close": "",
+      "dockets": [
+        "B-147-2026"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24671/foreign-trade-zone-ftz-64-notification-of-proposed-production-activity-sandvik-mining-and",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-04",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24689": {
+      "key": "fr-2026-24689",
+      "source": "federal_register",
+      "document": "2026-24689",
+      "label": "Proposed Rule",
+      "title": "Air Plan Approval; Missouri; Redesignation of the Missouri portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "summary": "The U.S. Environmental Protection Agency (EPA) is proposing to approve the Missouri Department of Natural Resources' (MoDNR's) February 5, 2026, request to redesignate the Missouri portion of the St. Louis, MO-IL bi-state nonattainment area to attainment for the 2015 ozone National Ambient Air Quality Standards (NAAQS). The St. Louis area includes Boles Township of Franklin County, St. Charles County, Jefferson County, St. Louis County, and St. Louis City in Missouri, and Madison, Monroe, and St. Clair counties in Illinois. The EPA is also proposing to approve, as a revision to the Missouri State Implementation Plan (SIP), the State's plan for maintaining the 2015 ozone NAAQS through 2037 in the St. Louis area, including the 2023 and 2037 volatile organic compound (VOC) and oxides of nitrogen (NO<INF>X</INF>) motor vehicle emissions budgets (budgets) for the Missouri portion of the St. Louis area. The EPA is also initiating the adequacy process for these budgets.",
+      "latest_date": "2026-12-04",
+      "latest_text": "Proposed rule.",
+      "comments_close": "2027-01-04",
+      "dockets": [
+        "EPA-R07-OAR-2026-8054",
+        "FRL-13626-01-R7"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24689/air-plan-approval-missouri-redesignation-of-the-missouri-portion-of-the-st-louis-mo-il-area-to",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-04",
+      "status": "new",
+      "in_matrix": ""
     }
   }
 }
