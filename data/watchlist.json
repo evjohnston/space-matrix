@@ -114107,6 +114107,29 @@
       "first_seen": "2026-12-04",
       "status": "new",
       "in_matrix": ""
+    },
+    "fr-2026-24774": {
+      "key": "fr-2026-24774",
+      "source": "federal_register",
+      "document": "2026-24774",
+      "label": "Notice",
+      "title": "Nordwind Airlines, Leningradskaya Str., Building 25, Office 27.28, Khimki City, 141402, Russia; Order Renewing Temporary Denial of Export Privileges",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "summary": "",
+      "latest_date": "2026-12-07",
+      "latest_text": "",
+      "comments_close": "",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24774/nordwind-airlines-leningradskaya-str-building-25-office-2728-khimki-city-141402-russia-order",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-05",
+      "status": "new",
+      "in_matrix": ""
     }
   }
 }
