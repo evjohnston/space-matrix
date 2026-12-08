@@ -114130,6 +114130,168 @@
       "first_seen": "2026-12-05",
       "status": "new",
       "in_matrix": ""
+    },
+    "fr-2026-24820": {
+      "key": "fr-2026-24820",
+      "source": "federal_register",
+      "document": "2026-24820",
+      "label": "Notice",
+      "title": "Atlantic Highly Migratory Species; Exempted Fishing, Scientific Research, Display, and Shark Research Fishery Permits; Letters of Acknowledgement",
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "summary": "NMFS announces its intent to issue exempted fishing permits (EFPs), scientific research permits (SRPs), display permits, shark research fishery permits, and letters of acknowledgement (LOAs) for Atlantic highly migratory species (HMS) in 2027. NMFS also requests applications for the 2027 shark research fishery. EFPs, SRPs, display permits, and shark research fishery permits exempt permit holders from specific regulations for the purposes of scientific research, data collection, and public display, among other things. The shark research fishery provides fishery-dependent and biological data collection to support shark stock assessments and other NMFS research and management objectives. LOAs acknowledge that researchers are conducting scientific research activities on board a scientific research vessel. Generally, exempted fishing and related permits are valid from the date of issuance through the end of the calendar year for which they are issued, unless otherwise specified in the permit, subject to the terms and conditions of individual permits.",
+      "latest_date": "2026-12-08",
+      "latest_text": "Notice of intent; request for comments; request for applications.",
+      "comments_close": "2027-01-07",
+      "dockets": [
+        "RTID 0648-XG195"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24820/atlantic-highly-migratory-species-exempted-fishing-scientific-research-display-and-shark-research",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-08",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24828": {
+      "key": "fr-2026-24828",
+      "source": "federal_register",
+      "document": "2026-24828",
+      "label": "Notice",
+      "title": "Name of Information Collection: Generic Clearance for Improving Customer Experience (OMB Circular A-11, Section 280 Implementation)",
+      "agencies": [
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "NASA, as part of its continuing effort to reduce paperwork and respondent burden, under the Paperwork Reduction Act (PRA), invites the general public and other Federal agencies to take this opportunity to comment on proposed and/or continuing information collections.",
+      "latest_date": "2026-12-08",
+      "latest_text": "Notice of extension of an existing information collection.",
+      "comments_close": "2027-01-07",
+      "dockets": [
+        "NASA Document Number: 26-059"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24828/name-of-information-collection-generic-clearance-for-improving-customer-experience-omb-circular-a-11",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          20,
+          "Abstract mentions “nasa”"
+        ]
+      ],
+      "first_seen": "2026-12-08",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24845": {
+      "key": "fr-2026-24845",
+      "source": "federal_register",
+      "document": "2026-24845",
+      "label": "Rule",
+      "title": "American Security Drone Act of 2023; Unmanned Aircraft System (UAS) List of Associated Elements",
+      "agencies": [
+        "Federal Acquisition Security Council"
+      ],
+      "summary": "The American Security Drone Act of 2023 restricts the ability of Federal agencies and recipients of Federal funding to procure or operate an unmanned aircraft (UA) or associated elements (collectively \"unmanned aircraft system (UAS)\") manufactured or assembled by certain foreign entities. This interim rule establishes the list of items that constitute \"associated elements\" subject to the Act's restrictions, and so helps to ensure that no Federal funds are used to buy or operate UAS that pose national security risks.",
+      "latest_date": "2026-12-08",
+      "latest_text": "Interim rule; request for comments.",
+      "comments_close": "",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24845/american-security-drone-act-of-2023-unmanned-aircraft-system-uas-list-of-associated-elements",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-08",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24883": {
+      "key": "fr-2026-24883",
+      "source": "federal_register",
+      "document": "2026-24883",
+      "label": "Proposed Rule",
+      "title": "Ground Safety Requirements Exception for Commercial Sites Located on Federal Launch or Reentry Sites",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "summary": "FAA proposes to amend its commercial space launch and reentry licensing regulations to streamline the licensing process and reduce regulatory burden for license applicants. Specifically, FAA proposes adding an exception to FAA ground safety requirements for license applicants conducting licensed activities from certain commercial launch or reentry sites.",
+      "latest_date": "2026-12-08",
+      "latest_text": "Notice of proposed rulemaking (NPRM).",
+      "comments_close": "2027-01-07",
+      "dockets": [
+        "Docket No.: FAA-2026-9938",
+        "Notice No. 27-02"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24883/ground-safety-requirements-exception-for-commercial-sites-located-on-federal-launch-or-reentry-sites",
+      "score": 88,
+      "tier": "High",
+      "reasons": [
+        [
+          35,
+          "Title mentions “launch or reentry”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (3 mentions)"
+        ],
+        [
+          15,
+          "Sustainability/safety terms: licensing, license, licensed"
+        ],
+        [
+          8,
+          "Binding rulemaking (proposed rule)"
+        ]
+      ],
+      "first_seen": "2026-12-08",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24884": {
+      "key": "fr-2026-24884",
+      "source": "federal_register",
+      "document": "2026-24884",
+      "label": "Proposed Rule",
+      "title": "Population Exposure Analysis Burden Reducing Clarification",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "summary": "FAA proposes to amend its commercial space launch and reentry licensing regulations to streamline the licensing process and reduce regulatory burden for license applicants. Specifically, FAA proposes to clarify that the population exposure analysis required for a vehicle license application only needs to account for people who are members of the public.",
+      "latest_date": "2026-12-08",
+      "latest_text": "Notice of proposed rulemaking (NPRM).",
+      "comments_close": "2027-01-07",
+      "dockets": [
+        "Docket No.: FAA-2026-9939",
+        "Notice No. 27-03"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24884/population-exposure-analysis-burden-reducing-clarification",
+      "score": 43,
+      "tier": "Low",
+      "reasons": [
+        [
+          20,
+          "Abstract mentions “commercial space”, “launch and reentry”"
+        ],
+        [
+          15,
+          "Sustainability/safety terms: licensing, license"
+        ],
+        [
+          8,
+          "Binding rulemaking (proposed rule)"
+        ]
+      ],
+      "first_seen": "2026-12-08",
+      "status": "new",
+      "in_matrix": ""
     }
   }
 }
