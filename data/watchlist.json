@@ -114292,6 +114292,86 @@
       "first_seen": "2026-12-08",
       "status": "new",
       "in_matrix": ""
+    },
+    "fr-2026-24964": {
+      "key": "fr-2026-24964",
+      "source": "federal_register",
+      "document": "2026-24964",
+      "label": "Notice",
+      "title": "Agency Information Collection Activities: Requests for Comments; Clearance of Renewed Approval of Information Collection: Experimental Permits for Reusable Suborbital Vehicles",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "summary": "The FAA is correcting a 60-day notice that was published on November 27, 2026. This document corrects the comment period. This correction is effective November 30, 2026. In the notice, the FAA inadvertently failed to cite that the comments are due 60 days after the publication in the Federal Register. In accordance with the Paperwork Reduction Act of 1995, FAA invites public to make public comments about our intention to request the Office of Management and Budget (OMB) approval to renew information collection. The FAA collects information from applicants for experimental permits to determine whether they satisfy the requirements for obtaining an experimental permit.",
+      "latest_date": "2026-12-09",
+      "latest_text": "CORRECTION of notice and request for comments.",
+      "comments_close": "2027-02-08",
+      "dockets": [
+        "Docket No. FAA-2026-7591"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24964/agency-information-collection-activities-requests-for-comments-clearance-of-renewed-approval-of",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-12-09",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24985": {
+      "key": "fr-2026-24985",
+      "source": "federal_register",
+      "document": "2026-24985",
+      "label": "Rule",
+      "title": "Promoting Employee Accountability",
+      "agencies": [
+        "Personnel Management Office"
+      ],
+      "summary": "The Office of Personnel Management (OPM) is issuing final regulations to improve the accountability of employees for poor performance and misconduct by streamlining the administrative procedures used by agencies to take performance-based and adverse actions. This rule also promotes transparency regarding employee poor performance and misconduct by restricting agencies' ability to engage in settlement agreements that remove official documentation of performance or conduct detrimental to the efficiency of the service.",
+      "latest_date": "2026-12-09",
+      "latest_text": "Final rule.",
+      "comments_close": "",
+      "dockets": [
+        "Docket ID: OPM-2025-0012"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-09",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25000": {
+      "key": "fr-2026-25000",
+      "source": "federal_register",
+      "document": "2026-25000",
+      "label": "Rule",
+      "title": "Prediction Markets; Public Interest Determinations",
+      "agencies": [
+        "Commodity Futures Trading Commission"
+      ],
+      "summary": "The Commodity Futures Trading Commission (\"Commission\" or \"CFTC\") is amending its rules concerning event contract derivatives. The markets for these event contracts are commonly referred to as \"prediction markets.\" In particular, the Commission is adopting amendments to further specify the types of event contracts that may be subject to a determination that they are contrary to the public interest, such that they may not be listed for trading or accepted for clearing on or through a CFTC-registered entity, as provided in the Commodity Exchange Act (\"CEA\" or \"Act\"). The amendments set out factors the Commission would apply in that determination and conform the process for that determination to the CEA. The Commission also is adopting amendments to the procedure for the Commission's determination to enhance clarity and organization, as well as a definition of the term \"gaming\" and a rule regarding when event contracts \"involve\" an underlying activity.",
+      "latest_date": "2026-12-09",
+      "latest_text": "Final rule.",
+      "comments_close": "",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-09",
+      "status": "new",
+      "in_matrix": ""
     }
   }
 }
