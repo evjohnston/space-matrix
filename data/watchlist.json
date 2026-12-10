@@ -114372,6 +114372,381 @@
       "first_seen": "2026-12-09",
       "status": "new",
       "in_matrix": ""
+    },
+    "fr-2026-25014": {
+      "key": "fr-2026-25014",
+      "source": "federal_register",
+      "document": "2026-25014",
+      "label": "Notice",
+      "title": "Notice of Request for Clearance of a New Information Collection: Intermodal Freight Facilities Air-to-Truck and Mail Cargo Geospatial Data Update",
+      "agencies": [
+        "Transportation Department",
+        "Transportation Statistics Bureau"
+      ],
+      "summary": "In accordance with the requirements of section 3506(c)(2)(A) of the Paperwork Reduction Act of 1995, this notice announces the intention of BTS to request approval by the Office of Management and Budget (OMB) for the bureau to update the geospatial \"Intermodal Freight Facilities Air-to-Truck\" dataset for the legislatively mandated National Transportation Atlas Database (NTAD). This data collection will reach out to airport industry experts at 113 major U.S. airports (which collectively handled about 98 percent of U.S. air freight in 2024) to verify the location of intermodal facilities, mail transfer facilities, and the physical and operational characteristics of these facilities within respective airport boundaries. The updated information will be published on the NTAD: https://geodata.bts.gov/.",
+      "latest_date": "2026-12-10",
+      "latest_text": "Notice and request for comments.",
+      "comments_close": "2027-01-11",
+      "dockets": [
+        "Docket No. RITA-2026-0001"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25014/notice-of-request-for-clearance-of-a-new-information-collection-intermodal-freight-facilities",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25027": {
+      "key": "fr-2026-25027",
+      "source": "federal_register",
+      "document": "2026-25027",
+      "label": "Rule",
+      "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "summary": "In recognition of changes in the relationship between the United States and Syria, and to facilitate increased U.S. commercial engagement with Syria in support of U.S. economic and strategic interests, the Department of Commerce (Commerce) is issuing this final rule to ease export controls on Syria. This final rule removes Syria from Country Groups E and D:5 and adds Syria to Country Group B. As a result of these changes, items designated EAR99 (i.e., not listed on the Commerce Control List) will not require a license for export or reexport to Syria (unless they are controlled for another reason, such as a restricted end user or end use); arms embargo-related restrictions will be removed; and a greater number of license exceptions or portions of license exceptions will now be available for Syria. This final rule builds on the September 2, 2025 final rule, \"Relaxing Export Controls for Syria,\" that made changes to the Syria export control measures under the EAR, following Executive Order (E.O.) 14312 of June 30, 2025, in which the President waived certain restrictions on Syria. It also follows several related actions taken by the Department of State, including issuing a waiver of certain arms-related statutory restrictions on August 24, 2026, rescinding Syria's designation as a state sponsor of terrorism on August 24, 2026, and removing Syria from the list of countries subject to a policy of denial for the export of defense articles and defense services effective October 1, 20",
+      "latest_date": "2026-12-10",
+      "latest_text": "Final rule.",
+      "comments_close": "",
+      "dockets": [
+        "Docket No. 261204-0003"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25064": {
+      "key": "fr-2026-25064",
+      "source": "federal_register",
+      "document": "2026-25064",
+      "label": "Proposed Rule",
+      "title": "Satellite Spectrum Abundance; Spectrum Abundance for Weird Space Stuff",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "In the document, the Federal Communications Commission (Commission or we) proposes and seeks comment on ways to free up 1,450 megahertz of spectrum in the Ku- and Ka- bands, along with 138.25 gigahertz in the D-band, for more intensive satellite communications. We also seek comment on adopting new allocations and technical rules for the inter-satellite service across several bands. In Commission also seeks comment on three new bands spanning thousands of megahertz that might be able to be used to control spacecraft: 2360-2395 MHz; 13.25-13.4 GHz; 100-300 GHz. We also seek comment on additional frequency bands that could be made available for communications in support of emergent space operations.",
+      "latest_date": "2026-12-10",
+      "latest_text": "Proposed rule.",
+      "comments_close": "2027-02-08",
+      "dockets": [
+        "SB Docket Nos. 25-180 and 26-54",
+        "FCC 26-65",
+        "FR ID 378744"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25064/satellite-spectrum-abundance-spectrum-abundance-for-weird-space-stuff",
+      "score": 83,
+      "tier": "High",
+      "reasons": [
+        [
+          35,
+          "Title mentions “satellite”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (4 mentions)"
+        ],
+        [
+          10,
+          "Sustainability/safety terms: spectrum"
+        ],
+        [
+          8,
+          "Binding rulemaking (proposed rule)"
+        ]
+      ],
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25106": {
+      "key": "fr-2026-25106",
+      "source": "federal_register",
+      "document": "2026-25106",
+      "label": "Notice",
+      "title": "Information Collection; Certified Cost or Pricing Data and Data Other Than Certified Cost or Pricing Data",
+      "agencies": [
+        "Management and Budget Office",
+        "Federal Procurement Policy Office",
+        "Defense Department",
+        "General Services Administration",
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "In accordance with the Paperwork Reduction Act of 1995 and OMB regulations, OFPP, DoD, GSA, and NASA invite the public to comment on an extension concerning certified cost or pricing data and data other than certified cost or pricing data. OFPP, DoD, GSA, and NASA invite comments on: whether the proposed collection of information is necessary for the proper performance of the functions of Federal Government acquisitions, including whether the information will have practical utility; the accuracy of the estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including the use of automated collection techniques or other forms of information technology. OMB has approved this information collection for use through April 30, 2027. OFPP, DoD, GSA, and NASA propose that OMB extend its approval for use for three additional years beyond the current expiration date.",
+      "latest_date": "2026-12-10",
+      "latest_text": "Notice and request for comments.",
+      "comments_close": "2027-02-08",
+      "dockets": [
+        "OMB Control No. 9000-0013",
+        "Docket No. 2026-0364",
+        "Sequence No. 1"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25106/information-collection-certified-cost-or-pricing-data-and-data-other-than-certified-cost-or-pricing",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (3 mentions)"
+        ]
+      ],
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25107": {
+      "key": "fr-2026-25107",
+      "source": "federal_register",
+      "document": "2026-25107",
+      "label": "Notice",
+      "title": "Information Collection; Federal Acquisition Regulation Part 3: Improper Business Practices and Personal Conflicts of Interest",
+      "agencies": [
+        "Management and Budget Office",
+        "Federal Procurement Policy Office",
+        "Defense Department",
+        "General Services Administration",
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "In accordance with the Paperwork Reduction Act of 1995 and OMB regulations, OFPP, DoD, GSA, and NASA invite the public to comment on an extension concerning Federal Acquisition Regulation part 3, Improper Business Practices and Personal Conflicts of Interest. OFPP, DoD, GSA, and NASA invite comments on: whether the proposed collection of information is necessary for the proper performance of the functions of Federal Government acquisitions, including whether the information will have practical utility; the accuracy of the estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including the use of automated collection techniques or other forms of information technology. OMB has approved this information collection for use through May 31, 2027. OFPP, DoD, GSA, and NASA propose that OMB extend its approval for use for three additional years beyond the current expiration date.",
+      "latest_date": "2026-12-10",
+      "latest_text": "Notice and request for comments.",
+      "comments_close": "2027-02-08",
+      "dockets": [
+        "OMB Control No. 9000-0018",
+        "Docket No. 2026-0365",
+        "Sequence No. 1"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25107/information-collection-federal-acquisition-regulation-part-3-improper-business-practices-and",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”, “federal acquisition regulation”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (3 mentions)"
+        ]
+      ],
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25108": {
+      "key": "fr-2026-25108",
+      "source": "federal_register",
+      "document": "2026-25108",
+      "label": "Notice",
+      "title": "Information Collection; Place of Performance",
+      "agencies": [
+        "Management and Budget Office",
+        "Federal Procurement Policy Office",
+        "Defense Department",
+        "General Services Administration",
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "In accordance with the Paperwork Reduction Act of 1995 and OMB regulations, OFPP, DoD, GSA, and NASA invite the public to comment on an extension concerning place of performance. OFPP, DoD, GSA, and NASA invite comments on: whether the proposed collection of information is necessary for the proper performance of the functions of Federal Government acquisitions, including whether the information will have practical utility; the accuracy of the estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including the use of automated collection techniques or other forms of information technology. OMB has approved this information collection for use through May 31, 2027. OFPP, DoD, GSA, and NASA propose that OMB extend its approval for use for three additional years beyond the current expiration date.",
+      "latest_date": "2026-12-10",
+      "latest_text": "Notice and request for comments.",
+      "comments_close": "2027-02-08",
+      "dockets": [
+        "OMB Control No. 9000-0047",
+        "Docket No. 2026-0366",
+        "Sequence No. 1"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25108/information-collection-place-of-performance",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (3 mentions)"
+        ]
+      ],
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25109": {
+      "key": "fr-2026-25109",
+      "source": "federal_register",
+      "document": "2026-25109",
+      "label": "Notice",
+      "title": "Information Collection; Certain Federal Acquisition Regulation Part 36 Construction Contract Requirements",
+      "agencies": [
+        "Management and Budget Office",
+        "Federal Procurement Policy Office",
+        "Defense Department",
+        "General Services Administration",
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "In accordance with the Paperwork Reduction Act of 1995 and OMB regulations, OFPP, DoD, GSA, and NASA invite the public to comment on an extension concerning certain Federal Acquisition Regulation (FAR) part 36 construction contract requirements. OFPP, DoD, GSA, and NASA invite comments on: whether the proposed collection of information is necessary for the proper performance of the functions of Federal Government acquisitions, including whether the information will have practical utility; the accuracy of the estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including the use of automated collection techniques or other forms of information technology. OMB has approved this information collection for use through April 30, 2027. OFPP, DoD, GSA, and NASA propose that OMB extend its approval for use for three additional years beyond the current expiration date.",
+      "latest_date": "2026-12-10",
+      "latest_text": "Notice and request for comments.",
+      "comments_close": "2027-02-08",
+      "dockets": [
+        "OMB Control No. 9000-0064",
+        "Docket No. 2026-0367",
+        "Sequence No. 1"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25109/information-collection-certain-federal-acquisition-regulation-part-36-construction-contract",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”, “federal acquisition regulation”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (3 mentions)"
+        ]
+      ],
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25110": {
+      "key": "fr-2026-25110",
+      "source": "federal_register",
+      "document": "2026-25110",
+      "label": "Notice",
+      "title": "Information Collection; Certain Federal Acquisition Regulation Part 22 Labor Requirements",
+      "agencies": [
+        "Management and Budget Office",
+        "Federal Procurement Policy Office",
+        "Defense Department",
+        "General Services Administration",
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "In accordance with the Paperwork Reduction Act of 1995 and OMB regulations, OFPP, DoD, GSA, and NASA invite the public to comment on an extension concerning certain Federal Acquisition Regulation (FAR) part 22 labor requirements. OFPP, DoD, GSA, and NASA invite comments on: whether the proposed collection of information is necessary for the proper performance of the functions of Federal Government acquisitions, including whether the information will have practical utility; the accuracy of the estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including the use of automated collection techniques or other forms of information technology. OMB has approved this information collection for use through May 31, 2027. OFPP, DoD, GSA, and NASA propose that OMB extend its approval for use for three additional years beyond the current expiration date.",
+      "latest_date": "2026-12-10",
+      "latest_text": "Notice and request for comments.",
+      "comments_close": "2027-02-08",
+      "dockets": [
+        "OMB Control No. 9000-0066",
+        "Docket No. 2026-0370",
+        "Sequence No. 1"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25110/information-collection-certain-federal-acquisition-regulation-part-22-labor-requirements",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”, “federal acquisition regulation”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (3 mentions)"
+        ]
+      ],
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25111": {
+      "key": "fr-2026-25111",
+      "source": "federal_register",
+      "document": "2026-25111",
+      "label": "Notice",
+      "title": "Information Collection; Small Business Size Rerepresentation",
+      "agencies": [
+        "Management and Budget Office",
+        "Federal Procurement Policy Office",
+        "Defense Department",
+        "General Services Administration",
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "In accordance with the Paperwork Reduction Act of 1995 and OMB regulations, OFPP, DoD, GSA, and NASA invite the public to comment on an extension concerning small business size rerepresentation. OFPP, DoD, GSA, and NASA invite comments on: whether the proposed collection of information is necessary for the proper performance of the functions of Federal Government acquisitions, including whether the information will have practical utility; the accuracy of the estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including the use of automated collection techniques or other forms of information technology. OMB has approved this information collection for use through May 31, 2027. OFPP, DoD, GSA, and NASA propose that OMB extend its approval for use for three additional years beyond the current expiration date.",
+      "latest_date": "2026-12-10",
+      "latest_text": "Notice and request for comments.",
+      "comments_close": "2027-02-08",
+      "dockets": [
+        "OMB Control No. 9000-0163",
+        "Docket No. 2026-0369",
+        "Sequence No. 1"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25111/information-collection-small-business-size-rerepresentation",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (3 mentions)"
+        ]
+      ],
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25112": {
+      "key": "fr-2026-25112",
+      "source": "federal_register",
+      "document": "2026-25112",
+      "label": "Notice",
+      "title": "Information Collection; Implementation of Federal Acquisition Supply Chain Security Act (FASCSA) Orders",
+      "agencies": [
+        "Management and Budget Office",
+        "Federal Procurement Policy Office",
+        "Defense Department",
+        "General Services Administration",
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "In accordance with the Paperwork Reduction Act of 1995 and OMB regulations, OFPP, DoD, GSA, and NASA invite the public to comment on an extension concerning the implementation of the Federal Acquisition Supply Chain Security Act (FASCSA) orders. OFPP, DoD, GSA, and NASA invite comments on: whether the proposed collection of information is necessary for the proper performance of the functions of Federal Government acquisitions, including whether the information will have practical utility; the accuracy of the estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including the use of automated collection techniques or other forms of information technology. OMB has approved this information collection for use through April 30, 2027. OFPP, DoD, GSA, and NASA propose that OMB extend its approval for use for three additional years beyond the current expiration date.",
+      "latest_date": "2026-12-10",
+      "latest_text": "Notice and request for comments.",
+      "comments_close": "2027-02-08",
+      "dockets": [
+        "OMB Control No. 9000-0205",
+        "Docket No. 2026-0368",
+        "Sequence No. 1"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25112/information-collection-implementation-of-federal-acquisition-supply-chain-security-act-fascsa-orders",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (3 mentions)"
+        ]
+      ],
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "in_matrix": ""
     }
   }
 }
