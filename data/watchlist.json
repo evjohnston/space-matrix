@@ -112574,6 +112574,2278 @@
       "first_seen": "2026-11-03",
       "status": "new",
       "in_matrix": ""
+    },
+    "fr-2026-22598": {
+      "key": "fr-2026-22598",
+      "source": "federal_register",
+      "document": "2026-22598",
+      "label": "Notice",
+      "title": "Bureau of Industry and Security",
+      "agencies": [
+        "Commerce Department"
+      ],
+      "summary": "",
+      "latest_date": "2026-11-05",
+      "latest_text": "",
+      "comments_close": "",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/11/05/2026-22598/bureau-of-industry-and-security",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-11-05",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-22600": {
+      "key": "fr-2026-22600",
+      "source": "federal_register",
+      "document": "2026-22600",
+      "label": "Rule",
+      "title": "Modernizing Spectrum Sharing for Satellite Broadband",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "In this document, the Space Bureau (Bureau or we) within the Federal Communications Commission (Commission) updates the initial set of geostationary (GSO) satellite network reference links adopted in the Modernizing Spectrum Sharing for Satellite Broadband Report and Order (Order). Ensuring the GSO reference links appropriately reflect typical and widespread GSO satellite operations in the United States will promote efficient spectrum sharing among today's broadband satellite systems.",
+      "latest_date": "2026-11-05",
+      "latest_text": "Final action.",
+      "comments_close": "",
+      "dockets": [
+        "SB Docket No. 25-157",
+        "DA 26-973",
+        "FR ID 375524"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/05/2026-22600/modernizing-spectrum-sharing-for-satellite-broadband",
+      "score": 83,
+      "tier": "High",
+      "reasons": [
+        [
+          35,
+          "Title mentions “satellite”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (6 mentions)"
+        ],
+        [
+          10,
+          "Sustainability/safety terms: spectrum"
+        ],
+        [
+          8,
+          "Binding rulemaking (rule)"
+        ]
+      ],
+      "first_seen": "2026-11-05",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-22739": {
+      "key": "fr-2026-22739",
+      "source": "federal_register",
+      "document": "2026-22739",
+      "label": "Rule",
+      "title": "Medicare Program: Hospital Outpatient Prospective Payment and Ambulatory Surgical Center Payment Systems; and Quality Reporting Programs; including the Hospital Outpatient Quality Reporting Program and Ambulatory Surgical Center Quality Program; Request for Information on Strengthening the Standardization and Comparability of Hospital Price Transparency (HPT) Data; Prior Authorization; Accrediting Organization (AO) Deeming for Emergency Medical Treatment and Labor Act (EMTALA); and Notices of Closure of Teaching Hospitals and Opportunities To Apply for Available Slots",
+      "agencies": [
+        "Health and Human Services Department",
+        "Centers for Medicare & Medicaid Services"
+      ],
+      "summary": "This final rule with comment period revises the Medicare Hospital Outpatient Prospective Payment System (OPPS) and the Medicare Ambulatory Surgical Center (ASC) payment system for calendar year 2027 based on our continuing experience with these systems. We also describe the changes to the amounts and factors used to determine the payment rates for Medicare services paid under the OPPS and those paid under the ASC payment systems. In addition, this final rule with comment period updates and refines the requirements for the Hospital Outpatient Quality Reporting Program and the Ambulatory Surgical Center Quality Reporting Program. There are no changes to the Rural Emergency Hospital Quality Reporting Program. We finalized the expansion of the prior authorization requirement to include additional Botulinum Toxin Injection services. We also finalized implementation of certain provisions of the Consolidated Appropriations Act, 2026, for off-campus outpatient departments of a provider. In addition, this final rule with comment period announces notices of closure of teaching hospitals and opportunities to apply for available slots. Additionally, we finalized the policy that hospital accrediting organizations (AOs) with deeming authority may assess compliance with certain Emergency Medical Treatment and Labor Act (EMTALA) administrative requirements under 42 CFR 489.20 during accreditation and reaccreditation surveys.",
+      "latest_date": "2026-11-06",
+      "latest_text": "Final rule with comment period.",
+      "comments_close": "2027-01-04",
+      "dockets": [
+        "CMS-1850-FC"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/06/2026-22739/medicare-program-hospital-outpatient-prospective-payment-and-ambulatory-surgical-center-payment",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-11-06",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-22750": {
+      "key": "fr-2026-22750",
+      "source": "federal_register",
+      "document": "2026-22750",
+      "label": "Rule",
+      "title": "Calendar Year 2027 Home Health Prospective Payment System (HH PPS) Rate Update; Requirements for the HH Quality Reporting Program and the Expanded HH Value-Based Purchasing Model; Medicare Provider Enrollment, Durable Medical Equipment (DME), and DME, Prosthetics, Orthotics, and Supplies (DMEPOS) Policies",
+      "agencies": [
+        "Health and Human Services Department",
+        "Centers for Medicare & Medicaid Services"
+      ],
+      "summary": "This final rule sets forth routine updates to the Medicare home health payment rates in accordance with existing statutory and regulatory requirements. In addition, this final rule discusses the behavior adjustments and finalizes a temporary behavior adjustment. It also finalizes the recalibrated case-mix weights and updated functional impairment levels; comorbidity subgroups; and low-utilization payment adjustment (LUPA) thresholds for CY 2027. Additionally, this final rule discusses and responds to comments on the provision of home health palliative care services and includes a summary of comments received on the request for information (RFI) on a home health specific wage index included in the proposed rule. This rule also finalizes changes to the Home Health Quality Reporting Program (HH QRP) and summarizes potential initiatives to improve alignment between the HH QRP and expanded Home Health Value- Based Purchasing (HHVBP) Model. Lastly, the rule clarifies the application of the DMEPOS face-to- face encounter requirements for the replacement of DMEPOS items; makes changes to the provider and supplier enrollment requirements; makes changes to implement a DME benefit expansion for infusion pumps and drugs; and discusses collection of information requirement changes regarding the DMEPOS Competitive Bidding Program (CBP) country of origin.",
+      "latest_date": "2026-11-09",
+      "latest_text": "Final rule.",
+      "comments_close": "",
+      "dockets": [
+        "CMS-1844-F"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22750/calendar-year-2027-home-health-prospective-payment-system-hh-pps-rate-update-requirements-for-the-hh",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-11-08",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-22777": {
+      "key": "fr-2026-22777",
+      "source": "federal_register",
+      "document": "2026-22777",
+      "label": "Notice",
+      "title": "Hazardous Materials: Notice of Applications for New Special Permits",
+      "agencies": [
+        "Transportation Department",
+        "Pipeline and Hazardous Materials Safety Administration"
+      ],
+      "summary": "In accordance with the procedures governing the application for, and the processing of, special permits from the Department of Transportation's Hazardous Material Regulations, notice is hereby given that the Office of Hazardous Materials Safety has received the application described herein.",
+      "latest_date": "2026-11-09",
+      "latest_text": "List of applications for special permits.",
+      "comments_close": "2026-12-09",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22777/hazardous-materials-notice-of-applications-for-new-special-permits",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “hazardous materials”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-11-08",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-22779": {
+      "key": "fr-2026-22779",
+      "source": "federal_register",
+      "document": "2026-22779",
+      "label": "Notice",
+      "title": "Hazardous Materials: Notice of Actions on Special Permits",
+      "agencies": [
+        "Transportation Department",
+        "Pipeline and Hazardous Materials Safety Administration"
+      ],
+      "summary": "In accordance with the procedures governing the application for, and the processing of, special permits from the Department of Transportation's Hazardous Material Regulations, notice is hereby given that the Office of Hazardous Materials Safety has granted or denied the application described herein.",
+      "latest_date": "2026-11-09",
+      "latest_text": "Notice of actions on special permit applications.",
+      "comments_close": "2026-12-09",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22779/hazardous-materials-notice-of-actions-on-special-permits",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “hazardous materials”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-11-08",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-22781": {
+      "key": "fr-2026-22781",
+      "source": "federal_register",
+      "document": "2026-22781",
+      "label": "Rule",
+      "title": "Technical Corrections of Commercial Space Transportation Regulations",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "summary": "This final rule contains technical corrections in FAA regulations.",
+      "latest_date": "2026-11-09",
+      "latest_text": "Final rule; technical amendment.",
+      "comments_close": "",
+      "dockets": [
+        "Docket No.: FAA-2026-7035",
+        "Amdt. Nos. 413-15, 414-5, 450-4, 460-5"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22781/technical-corrections-of-commercial-space-transportation-regulations",
+      "score": 43,
+      "tier": "Low",
+      "reasons": [
+        [
+          35,
+          "Title mentions “commercial space”"
+        ],
+        [
+          8,
+          "Binding rulemaking (rule)"
+        ]
+      ],
+      "first_seen": "2026-11-08",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-22782": {
+      "key": "fr-2026-22782",
+      "source": "federal_register",
+      "document": "2026-22782",
+      "label": "Proposed Rule",
+      "title": "Flight Abort Burden Reducing Clarification on End of Flight Safety Limits",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "summary": "FAA proposes to amend its commercial space launch and reentry licensing regulations to streamline the licensing process and reduce regulatory burden for license applicants. Specifically, FAA proposes to clarify the conditions under which a vehicle operator is not required to abort a flight.",
+      "latest_date": "2026-11-09",
+      "latest_text": "Notice of proposed rulemaking (NPRM).",
+      "comments_close": "2026-12-09",
+      "dockets": [
+        "Docket No.: FAA-2026-9943",
+        "Notice No. 26-21"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22782/flight-abort-burden-reducing-clarification-on-end-of-flight-safety-limits",
+      "score": 43,
+      "tier": "Low",
+      "reasons": [
+        [
+          20,
+          "Abstract mentions “commercial space”, “launch and reentry”"
+        ],
+        [
+          15,
+          "Sustainability/safety terms: licensing, license"
+        ],
+        [
+          8,
+          "Binding rulemaking (proposed rule)"
+        ]
+      ],
+      "first_seen": "2026-11-08",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-22783": {
+      "key": "fr-2026-22783",
+      "source": "federal_register",
+      "document": "2026-22783",
+      "label": "Proposed Rule",
+      "title": "Flight Safety Limits Objectives Burden Reducing Clarification",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "summary": "FAA proposes to amend its commercial space launch and reentry licensing regulations to streamline the licensing process and reduce regulatory burden for license applicants. Specifically, FAA proposes to clarify the requirements for establishing flight safety limits that define when a vehicle operator must initiate flight abort.",
+      "latest_date": "2026-11-09",
+      "latest_text": "Notice of proposed rulemaking (NPRM).",
+      "comments_close": "2026-12-09",
+      "dockets": [
+        "Docket No.: FAA-2026- 9937",
+        "Notice No. 26-24"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22783/flight-safety-limits-objectives-burden-reducing-clarification",
+      "score": 43,
+      "tier": "Low",
+      "reasons": [
+        [
+          20,
+          "Abstract mentions “commercial space”, “launch and reentry”"
+        ],
+        [
+          15,
+          "Sustainability/safety terms: licensing, license"
+        ],
+        [
+          8,
+          "Binding rulemaking (proposed rule)"
+        ]
+      ],
+      "first_seen": "2026-11-08",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-22784": {
+      "key": "fr-2026-22784",
+      "source": "federal_register",
+      "document": "2026-22784",
+      "label": "Proposed Rule",
+      "title": "Conditional Expected Casualty Exception for Failures Resulting in an Uncontrolled Atmospheric Return",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "summary": "FAA proposes to amend its commercial space launch and reentry licensing regulations to streamline the licensing process and reduce regulatory burden for license applicants. Specifically, FAA proposes to allow a launch and reentry vehicle operator to protect against high consequence events during an uncontrolled atmospheric return by showing that there would be sufficient breakup of the vehicle to ensure protection against a single event expected to produce multiple casualties.",
+      "latest_date": "2026-11-09",
+      "latest_text": "Notice of proposed rulemaking (NPRM).",
+      "comments_close": "2026-12-09",
+      "dockets": [
+        "Docket No.: FAA-2026-9942",
+        "Notice No. 26-20"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22784/conditional-expected-casualty-exception-for-failures-resulting-in-an-uncontrolled-atmospheric-return",
+      "score": 53,
+      "tier": "Medium",
+      "reasons": [
+        [
+          30,
+          "Abstract repeatedly discusses space (3 mentions)"
+        ],
+        [
+          15,
+          "Sustainability/safety terms: licensing, license"
+        ],
+        [
+          8,
+          "Binding rulemaking (proposed rule)"
+        ]
+      ],
+      "first_seen": "2026-11-08",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-22789": {
+      "key": "fr-2026-22789",
+      "source": "federal_register",
+      "document": "2026-22789",
+      "label": "Presidential Document",
+      "title": "The American Declaration of Freedom in Space",
+      "agencies": [
+        "Executive Office of the President"
+      ],
+      "summary": "",
+      "latest_date": "2026-11-06",
+      "latest_text": "",
+      "comments_close": "",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/11/06/2026-22789/the-american-declaration-of-freedom-in-space",
+      "score": 27,
+      "tier": "Low",
+      "reasons": [
+        [
+          12,
+          "Title says “space” (ambiguous on its own)"
+        ],
+        [
+          15,
+          "Title term confirmed as space-related by the summary, subjects or committee"
+        ]
+      ],
+      "first_seen": "2026-11-06",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-22792": {
+      "key": "fr-2026-22792",
+      "source": "federal_register",
+      "document": "2026-22792",
+      "label": "Rule",
+      "title": "Medicare Drug Price Negotiation Program and Medicare Prescription Drug Benefit Program",
+      "agencies": [
+        "Health and Human Services Department",
+        "Centers for Medicare & Medicaid Services"
+      ],
+      "summary": "This rule finalizes and codifies the Medicare Drug Price Negotiation Program (\"Negotiation Program\") and establishes certain new policies for the Negotiation Program and the Medicare Prescription Drug Benefit Program (\"Part D Program\") as required by the Inflation Reduction Act of 2022. This final rule also finalizes a proposed policy for specific fixed combination drugs that are new formulations.",
+      "latest_date": "2026-11-09",
+      "latest_text": "Final rule.",
+      "comments_close": "",
+      "dockets": [
+        "CMS-4215-F"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22792/medicare-drug-price-negotiation-program-and-medicare-prescription-drug-benefit-program",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-11-08",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-22887": {
+      "key": "fr-2026-22887",
+      "source": "federal_register",
+      "document": "2026-22887",
+      "label": "Rule",
+      "title": "Air Plan Approval; Michigan; Determination of Attainment by the Attainment Date for the 2015 Ozone Standards",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "summary": "The U.S. Environmental Protection Agency (EPA) is determining under the Clean Air Act (CAA) that the Detroit, Michigan Moderate nonattainment area (\"Detroit area\" or \"area\") attained the 2015 ozone National Ambient Air Quality Standards (NAAQS) by the applicable attainment date. This determination relies on the EPA's concurrence on an exceptional events request submitted by the Michigan Department of Environment, Great Lakes, and Energy (EGLE) on February 19, 2026, and concurred on by the EPA on March 24, 2026. Therefore, the EPA is taking final agency action on Michigan's exceptional events request. This action fulfills the EPA's statutory obligation to determine whether the Detroit area attained the 2015 ozone NAAQS by the Moderate attainment date of August 3, 2024.",
+      "latest_date": "2026-11-10",
+      "latest_text": "Final rule.",
+      "comments_close": "",
+      "dockets": [
+        "EPA-R05-OAR-2026-3070",
+        "FRL-13352-02-R5"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22887/air-plan-approval-michigan-determination-of-attainment-by-the-attainment-date-for-the-2015-ozone",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-11-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-22898": {
+      "key": "fr-2026-22898",
+      "source": "federal_register",
+      "document": "2026-22898",
+      "label": "Notice",
+      "title": "Notice of Intent To Prepare a Programmatic Environmental Impact Statement (PEIS), Open Public Scoping Period, and Hold Public Scoping Meetings on the Proposed SpaceX Starship-Super Heavy Launch and Landing Operations at the Boca Chica Launch Site at Starbase, Texas and Expansion of Starship Landing and Expenditure Locations",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "summary": "In accordance with the National Environmental Policy Act of 1969, as amended (NEPA) and FAA Order 1050.1G, FAA National Environmental Policy Act Implementing Procedures, the FAA is providing an update regarding its notice intent to prepare a PEIS analyzing Space Exploration Technologies Corp.'s (SpaceX) proposal to increase Starship-Super Heavy operations at the Boca Chica Launch Site at Starbase, TX and expand Starship landing and expenditure locations. Subsequent license modifications or renewals under 14 CFR part 400 are within the scope of the PEIS, and the issuance of temporary airspace closures associated with the Proposed Action are included in FAA's Federal Action. FAA is requesting comments concerning the alternatives or impacts and on relevant information, studies, or analyses with respect to the proposed agency action. A Draft PEIS will be released for public review and comment at a later date.",
+      "latest_date": "2026-11-10",
+      "latest_text": "Update regarding the notice of intent to prepare a PEIS, extending the public scoping period, and holding public scoping meetings.",
+      "comments_close": "",
+      "dockets": [
+        "FAA-2026-12808"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22898/notice-of-intent-to-prepare-a-programmatic-environmental-impact-statement-peis-open-public-scoping",
+      "score": 35,
+      "tier": "Low",
+      "reasons": [
+        [
+          35,
+          "Title mentions “launch site”"
+        ],
+        [
+          -30,
+          "Title has a non-space context: “meetings”"
+        ],
+        [
+          20,
+          "Abstract mentions “space exploration”, “launch site”"
+        ],
+        [
+          10,
+          "Sustainability/safety terms: license"
+        ]
+      ],
+      "first_seen": "2026-11-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23040": {
+      "key": "fr-2026-23040",
+      "source": "federal_register",
+      "document": "2026-23040",
+      "label": "Rule",
+      "title": "National Television Multiple Ownership Rule",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "In this document, the Federal Communications Commission (Commission) repeals the national television multiple ownership rule (national cap), which prohibits a commercial television licensee from having a cognizable interest in television stations that have an aggregate national audience reach above 39%. The Commission finds, given seismic changes in the modern media marketplace, that the rule's repeal will help empower local broadcast television stations to operate in the public interest and to better serve the needs and interests of their local communities. The Commission will review on a case-by-case basis proposed transactions that would have been prohibited under the national cap to determine whether a proposed transaction would serve the Commission's media ownership goals of localism, competition, and viewpoint diversity.",
+      "latest_date": "2026-11-12",
+      "latest_text": "Final rule.",
+      "comments_close": "",
+      "dockets": [
+        "MB Docket No. 17-318",
+        "FCC 26-53",
+        "FR ID 376834"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23040/national-television-multiple-ownership-rule",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-11-11",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23042": {
+      "key": "fr-2026-23042",
+      "source": "federal_register",
+      "document": "2026-23042",
+      "label": "Notice",
+      "title": "Information Collection Being Submitted for Review and Approval to Office of Management and Budget",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "As part of its continuing effort to reduce paperwork burdens, as required by the Paperwork Reduction Act (PRA) of 1995, the Federal Communications Commission (FCC or the Commission) invites the general public and other Federal Agencies to take this opportunity to comment on the following information collection. Pursuant to the Small Business Paperwork Relief Act of 2002, the FCC seeks specific comment on how it can further reduce the information collection burden for small business concerns with fewer than 25 employees.",
+      "latest_date": "2026-11-12",
+      "latest_text": "Notice; request for comments.",
+      "comments_close": "2026-12-14",
+      "dockets": [
+        "OMB 3060-0678",
+        "FR ID 376960"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23042/information-collection-being-submitted-for-review-and-approval-to-office-of-management-and-budget",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-11-11",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23109": {
+      "key": "fr-2026-23109",
+      "source": "federal_register",
+      "document": "2026-23109",
+      "label": "Proposed Rule",
+      "title": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "summary": "This action proposes to amend Class C airspace at the President Donald J. Trump International Airport (DJT), West Palm Beach, FL. The FAA is proposing this action to enhance the efficient management of air traffic operations and reduce the potential for midair collision in the West Palm Beach, FL, terminal area.",
+      "latest_date": "2026-11-13",
+      "latest_text": "Notice of proposed rulemaking (NPRM).",
+      "comments_close": "2027-01-12",
+      "dockets": [
+        "Docket No. FAA-2026-5281",
+        "Airspace Docket No. 26-AWA-1"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/13/2026-23109/amendment-of-class-c-airspace-president-donald-j-trump-international-airport-fl",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “airspace”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-11-13",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23216": {
+      "key": "fr-2026-23216",
+      "source": "federal_register",
+      "document": "2026-23216",
+      "label": "Notice",
+      "title": "Information Collections Being Reviewed by the Federal Communications Commission Under Delegated Authority",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "As part of its continuing effort to reduce paperwork burdens, and as required by the Paperwork Reduction Act (PRA) of 1995, the Federal Communications Commission (Commission) invites the general public and other Federal agencies to take this opportunity to comment on the following information collection. Comments are requested concerning: whether the collection of information is necessary for the proper performance of the functions of the Commission, including whether the information shall have practical utility; the accuracy of the Commission's burden estimate; ways to enhance the quality, utility, and clarity of the information collected; ways to minimize the burden of the collection of information on the respondents, including the use of automated collection techniques or other forms of information technology; and ways to further reduce the information collection burden on small business concerns with fewer than 25 employees.",
+      "latest_date": "2026-11-16",
+      "latest_text": "Notice; request for comments.",
+      "comments_close": "2027-01-15",
+      "dockets": [
+        "OMB 3060-0546, OMB 3060-1326",
+        "FR ID 377154"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23216/information-collections-being-reviewed-by-the-federal-communications-commission-under-delegated",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collections”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-11-14",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23292": {
+      "key": "fr-2026-23292",
+      "source": "federal_register",
+      "document": "2026-23292",
+      "label": "Notice",
+      "title": "Agency Information Collection Activities; Comment Request; Workforce Innovation and Opportunity Act Joint Quarterly Narrative Report",
+      "agencies": [
+        "Labor Department",
+        "Employment and Training Administration"
+      ],
+      "summary": "The Department of Labor's (DOL) Employment and Training Administration (ETA) is soliciting comments concerning a proposed revision for the authority to conduct the information collection request (ICR) titled, \"Workforce Innovation and Opportunity Act Joint Quarterly Narrative Report.\" This comment request is part of continuing Departmental efforts to reduce paperwork and respondent burden in accordance with the Paperwork Reduction Act of 1995 (PRA).",
+      "latest_date": "2026-11-16",
+      "latest_text": "Notice.",
+      "comments_close": "2027-01-15",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23292/agency-information-collection-activities-comment-request-workforce-innovation-and-opportunity-act",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-11-14",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23369": {
+      "key": "fr-2026-23369",
+      "source": "federal_register",
+      "document": "2026-23369",
+      "label": "Notice",
+      "title": "Proposed Information Collection Activity; Community Services Block Grant Model State Plan Applications",
+      "agencies": [
+        "Health and Human Services Department",
+        "Children and Families Administration"
+      ],
+      "summary": "The Office of Community Services (OCS), Administration for Children and Families (ACF) requests a 3-year extension of the Community Services Block Grant (CSBG) State Plan, CSBG Eligible Entity Master List, and the American Customer Survey Index (ACSI) forms (Office of Management and Budget (OMB) #: 0970-0382, expiration August 31, 2027). There are changes requested to these information collections to reduce burden.",
+      "latest_date": "2026-11-17",
+      "latest_text": "Request for public comments.",
+      "comments_close": "2027-01-19",
+      "dockets": [
+        "Office of Management and Budget #: 0970-0382"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23369/proposed-information-collection-activity-community-services-block-grant-model-state-plan",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-11-17",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23385": {
+      "key": "fr-2026-23385",
+      "source": "federal_register",
+      "document": "2026-23385",
+      "label": "Rule",
+      "title": "Modernizing the Commission's National Environmental Policy Act Rules",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "In this document (Order), the Federal Communications Commission (\"Commission\" or \"FCC\") takes action to cut through outdated and unnecessary burdens that have slowed deployment of critical communications networks. These reforms restore balance to the Commission's National Environmental Policy Act (NEPA) implementation by providing clear and predictable rules to ensure NEPA serves as a tool for informed decision-making rather than a barrier to investment, innovation, and connectivity.",
+      "latest_date": "2026-11-17",
+      "latest_text": "Final rule.",
+      "comments_close": "",
+      "dockets": [
+        "WT Docket No. 25-217",
+        "FCC 26-64",
+        "FR ID 374712"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-11-17",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23397": {
+      "key": "fr-2026-23397",
+      "source": "federal_register",
+      "document": "2026-23397",
+      "label": "Proposed Rule",
+      "title": "Modernizing to Electronic Payments",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "summary": "FAA proposes to modernize its payment systems to require electronic payments and eliminate the option to pay by paper payment methods such as cash, money orders, and paper checks. This proposal complies with Executive Order 14247 titled \"Modernizing Payments To and From America's Bank Account,\" which seeks to increase the efficiency of the Federal Government by phasing out paper receipts and mandating electronic payments to and from agencies.",
+      "latest_date": "2026-11-17",
+      "latest_text": "Notice of proposed rulemaking (NPRM).",
+      "comments_close": "2027-01-04",
+      "dockets": [
+        "Docket No. FAA-2026-3538",
+        "Notice No. 27-01"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23397/modernizing-to-electronic-payments",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-11-17",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23415": {
+      "key": "fr-2026-23415",
+      "source": "federal_register",
+      "document": "2026-23415",
+      "label": "Rule",
+      "title": "Copyright Office Fees",
+      "agencies": [
+        "Library of Congress",
+        "Copyright Office, Library of Congress"
+      ],
+      "summary": "The Copyright Office is publishing a final rule establishing adjusted fees for registration, recordation, record retrieval, search and certification, the Licensing Section services, and other services. The Office last adjusted fees in 2020, based on a study of our fiscal 2016 and 2017 costs. Since that time, the costs of providing Office services have risen substantially due to inflation and other increases. The adjusted fees are intended to enable recovery of a percentage of the Office's costs, closer to historical levels, without imposing undue barriers to access its services. This rule will take effect January 5, 2027.",
+      "latest_date": "2026-11-18",
+      "latest_text": "Final rule.",
+      "comments_close": "",
+      "dockets": [
+        "Docket No. 2026-2"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/18/2026-23415/copyright-office-fees",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-11-18",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23434": {
+      "key": "fr-2026-23434",
+      "source": "federal_register",
+      "document": "2026-23434",
+      "label": "Notice",
+      "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Type-Approval Requirements for Vessel Monitoring Systems (VMS)",
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "summary": "",
+      "latest_date": "2026-11-18",
+      "latest_text": "",
+      "comments_close": "",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/11/18/2026-23434/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ]
+      ],
+      "first_seen": "2026-11-18",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23450": {
+      "key": "fr-2026-23450",
+      "source": "federal_register",
+      "document": "2026-23450",
+      "label": "Proposed Rule",
+      "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Military Readiness Activities in the Mariana Islands Training and Testing Study Area",
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "summary": "NMFS has received a request from the U.S. Department of the Navy (including the U.S. Navy and the U.S. Marine Corps; Navy) and on behalf of the U.S. Coast Guard (Coast Guard), U.S. Army (Army), and U.S. Air Force (Air Force) (hereafter, Navy, Coast Guard, Army, and Air Force are collectively referred to as the Action Proponents) for Incidental Take Regulations (ITR) and an associated Letter of Authorization (LOA) pursuant to the Marine Mammal Protection Act (MMPA). The requested regulations would govern the authorization of take of marine mammals incidental to training and testing activities and modernization and sustainment of ranges conducted in the Mariana Islands Training and Testing (MITT) Study Area over the course of 7 years from July 2027 through July 2034. NMFS requests comments on this proposed rule. NMFS will consider public comments prior to making any final decision on the promulgation of the requested ITR and issuance of the LOA; agency responses to public comments will be summarized in the final rule, if issued. The Action Proponents' activities are considered military readiness activities pursuant to the MMPA, as amended by the National Defense Authorization Act for Fiscal Year 2004 (2004 NDAA) and the NDAA for Fiscal Year 2019 (2019 NDAA).",
+      "latest_date": "2026-11-18",
+      "latest_text": "Proposed rule; proposed letter of authorization; request for comments.",
+      "comments_close": "2026-12-18",
+      "dockets": [
+        "Docket No. 261113-0006"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/18/2026-23450/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-11-18",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23467": {
+      "key": "fr-2026-23467",
+      "source": "federal_register",
+      "document": "2026-23467",
+      "label": "Notice",
+      "title": "Sunshine Act; Open Commission Meeting Thursday, November 19, 2026",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "The Commission will consider a Report and Order that would authorize non- federal operation of radio frequency jamming solutions in the limited context of correctional facilities, in compliance with applicable congressional statutes. It will also consider a Further Notice that would seek comment on a proposed framework to authorize jamming solutions on unlicensed spectrum, the application of jamming solutions to satellite communications, and potential additional safeguards. 2............................. Wireless Title: Unleashing Telecommunicatio American Drone ns. Dominance (GN Docket No. 26-74) and Facilitating Opportunities for Advanced Air Mobility (WT Docket No. 24-629). Summary: The Commission will consider a Report and Order that would amend the rules governing three bands, the 450 MHz band, the 24.45- 24.65 GHz band, and the 849-851 MHz/894- 896 MHz band, to support the deployment of Unmanned Aircraft Systems (UAS), counter-UAS technologies, and expanded aviation broadband connectivity. 3............................. Wireline Title: Numbering Competition. Policies for Modern Communications (WC Docket No. 13-97); Telephone Number Requirements for IP- Enabled Service Providers (WC Docket No. 07-243); and Implementation of TRACED Act Section 6(a)--Knowledge of Customers by Entities with Access to Numbering Resources (WC Docket No. 20-67). Summary: The Commission will consider a Fourth Report and Order and Fourth Further Notice of Proposed Rulemaking as an important next",
+      "latest_date": "2026-11-18",
+      "latest_text": "",
+      "comments_close": "",
+      "dockets": [
+        "FR ID 378431"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/18/2026-23467/sunshine-act-open-commission-meeting-thursday-november-19-2026",
+      "score": 10,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “sunshine act”, “open commission meeting”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (11 mentions)"
+        ],
+        [
+          10,
+          "Sustainability/safety terms: spectrum"
+        ]
+      ],
+      "first_seen": "2026-11-18",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23529": {
+      "key": "fr-2026-23529",
+      "source": "federal_register",
+      "document": "2026-23529",
+      "label": "Rule",
+      "title": "Addressing Remote Access to Advanced Semiconductors",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "summary": "In this interim final rule (IFR), the Department of Commerce is establishing new rules to prevent certain foreign actors from leveraging advanced computing power based on U.S. technology to threaten U.S. national security and foreign policy interests. First, this rule establishes new restrictions which will apply for exports, reexports, or transfers (in-country) to overseas data centers that remotely supply significant volumes of compute to companies headquartered in Country Group D:5 or Macau. These restrictions will undermine the ability of companies headquartered in countries of concern from using U.S. advanced Super Intelligence (SI) semiconductors to train advanced SI models. Data centers, foreign foundries, and chip exporters are required to perform robust due diligence on their customers, including any direct or indirect ownership or control by persons in Country Group D:5 or Macau, as part of complying with this new control. The license requirement will not apply to commercial recommender systems, such as those used by online retailers or social media companies, as these functions do not pose the same national security threat. Second, in addition to the current license requirements for advanced semiconductors, a license will be required to export, reexport, or transfer (in-country) advanced semiconductors to Indonesia, Malaysia, Singapore, Thailand, or Brazil (and any additional country designated by the Secretary of Commerce, in consultation with the Secretary of Sta",
+      "latest_date": "2026-11-19",
+      "latest_text": "Interim final rule.",
+      "comments_close": "2027-01-19",
+      "dockets": [
+        "Docket No. 261116-0005"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-11-19",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23630": {
+      "key": "fr-2026-23630",
+      "source": "federal_register",
+      "document": "2026-23630",
+      "label": "Notice",
+      "title": "NuFuels, Inc.; Crownpoint Uranium Recovery Project; Draft Environmental Assessment and Draft Programmatic Agreement",
+      "agencies": [
+        "Nuclear Regulatory Commission"
+      ],
+      "summary": "The U.S. Nuclear Regulatory Commission (NRC) is issuing for public comment a draft environmental assessment (EA) and finding of no significant impact (FONSI) and draft programmatic agreement (PA) regarding the proposed renewal of Source and Byproduct Materials License Number SUA-1580, which authorizes NuFuels, Inc., to operate the proposed Crownpoint Uranium Project (CUP) in situ recovery (ISR) facility. NuFuels requests a renewed license that, if granted, would authorize it to construct and operate the CUP for 20 years beyond the date of the renewed license. The CUP operations are proposed on four project areas in the Church Rock and Crownpoint areas of McKinley County, New Mexico (Church Rock Section 8, Church Rock Section 17, Unit 1, and Crownpoint).",
+      "latest_date": "2026-11-20",
+      "latest_text": "Notice; request for comment.",
+      "comments_close": "2026-12-21",
+      "dockets": [
+        "Docket No. 040-08968",
+        "NRC-2026-1882"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23630/nufuels-inc-crownpoint-uranium-recovery-project-draft-environmental-assessment-and-draft",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-11-20",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23640": {
+      "key": "fr-2026-23640",
+      "source": "federal_register",
+      "document": "2026-23640",
+      "label": "Notice",
+      "title": "Arms Sales Notification",
+      "agencies": [
+        "Defense Department"
+      ],
+      "summary": "The DoD (referred to herein as \"the Department,\" \"Department of War\" or \"DoW\") is publishing the unclassified text of an arms sales notification.",
+      "latest_date": "2026-11-20",
+      "latest_text": "Arms sales notice.",
+      "comments_close": "",
+      "dockets": [
+        "Transmittal No. 26-1K"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23640/arms-sales-notification",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-11-20",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23654": {
+      "key": "fr-2026-23654",
+      "source": "federal_register",
+      "document": "2026-23654",
+      "label": "Notice",
+      "title": "Arms Sales Notification",
+      "agencies": [
+        "Defense Department"
+      ],
+      "summary": "The DoD (referred to herein as \"the Department,\" \"Department of War\" or \"DoW\") is publishing the unclassified text of an arms sales notification.",
+      "latest_date": "2026-11-20",
+      "latest_text": "Arms sales notice.",
+      "comments_close": "",
+      "dockets": [
+        "Transmittal No. 26-91"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23654/arms-sales-notification",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-11-20",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23786": {
+      "key": "fr-2026-23786",
+      "source": "federal_register",
+      "document": "2026-23786",
+      "label": "Rule",
+      "title": "Miscellaneous Technical Amendments; Technical Amendment",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "summary": "This technical amendment contains non-substantive corrections to address typographical errors, editorial errors, and outdated or incorrect references in various parts of FAA regulations.",
+      "latest_date": "2026-11-23",
+      "latest_text": "Final rule; technical amendment.",
+      "comments_close": "",
+      "dockets": [
+        "Docket No.: FAA-2026-4853",
+        "Amdt. Nos. 1-81, 5-3, 13-41, 15-5, 16-2, 17-2, 21-111, 23-66, 25-154, 26-8, 27-52, 29-60, 31-6, 33-37, 34-8, 35-11, 38-2, 39-20000, 43-65, 48-4, 61-162, 63-49, 65-68, 67-24, 71-59, 73-10, 77-14, 91-386, 95-341, 97-1341, 99-17, 101-12, 103-18, 105-14, 110-"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23786/miscellaneous-technical-amendments-technical-amendment",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-11-21",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23812": {
+      "key": "fr-2026-23812",
+      "source": "federal_register",
+      "document": "2026-23812",
+      "label": "Proposed Rule",
+      "title": "Cybersecurity Labeling for Internet of Things",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "In this document, the Public Safety and Homeland Security Bureau (Bureau) of the Federal Communications Commission (Commission or FCC) seeks comment on recommendations for the U.S. Cyber Trust Mark (USCTM) program, a voluntary cybersecurity labeling program for wireless consumer Internet of Things (IoT) products. The Bureau seeks comment on the design and placement of the FCC IoT Label, display of product registry information, certification renewal, post-market surveillance, and procedures for complaints, noncompliant products, and program administrators that withdraw or whose authority is terminated. These actions would support the establishment and effective administration of the USCTM program and provide consumers with accessible cybersecurity information about certified IoT products.",
+      "latest_date": "2026-11-23",
+      "latest_text": "Proposed rule.",
+      "comments_close": "2027-01-07",
+      "dockets": [
+        "PS Docket No. 23-239, DA 26-1162",
+        "FR ID 377778"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23812/cybersecurity-labeling-for-internet-of-things",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-11-21",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23830": {
+      "key": "fr-2026-23830",
+      "source": "federal_register",
+      "document": "2026-23830",
+      "label": "Proposed Rule",
+      "title": "Connect America Fund; A National Broadband Plan for Our Future High-Cost Universal Support, Reforming the High-Cost Program for an All-IP Future, Safeguarding Universal Service Funding Through Effective Applicant Vetting",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "In this document, the Federal Communications Commission (FCC or Commission) initiates a rulemaking to establish a vetting process for applicants for, and other recipients of, certain new funding awards of high-cost Universal Service Fund (USF) support.",
+      "latest_date": "2026-11-23",
+      "latest_text": "Proposed rule.",
+      "comments_close": "2026-12-23",
+      "dockets": [
+        "WC Docket Nos. 10-90, 26-96, 26-288",
+        "FCC No. 26-75",
+        "FR ID 378440"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23830/connect-america-fund-a-national-broadband-plan-for-our-future-high-cost-universal-support-reforming",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-11-21",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23905": {
+      "key": "fr-2026-23905",
+      "source": "federal_register",
+      "document": "2026-23905",
+      "label": "Notice",
+      "title": "Wireless Telecommunications Bureau Seeks Comment on Whether Proposed Upper C-Band Relocation Coordinator Satisfies Selection Criteria",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "In this document, the Wireless Telecommunications Bureau (Bureau) invites interested parties to comment on whether the proposed Relocation Coordinator selected by the eligible space station operators in the Upper C-band satisfies the criteria established by the Federal Communications Commission (Commission) in Upper C-band (3.98-4.2 GHz); Expanding Flexible Use of the 3.7 to 4.2 GHz Band, GN Docket Nos. 25-59 and 18-122, Report and Order, Order of Proposed Modification, and Order on Reconsideration, FCC 26-46 (July 24, 2026) (Upper C-band R&O). In the Upper C-band R&O, the Commission adopted rules to make 160 megahertz of mid-band spectrum available for flexible use throughout the contiguous United States by transitioning incumbent Fixed Satellite Service (FSS) operations out of 4.0-4.16 GHz. The Upper C-band R&O required eligible space station operators to select a Relocation Coordinator that will be responsible for managing the overall transition and coordinating relocation actions among eligible FSS space station operators, incumbent FSS earth station operators, and new Upper C-band flexible use licensees.",
+      "latest_date": "2026-11-24",
+      "latest_text": "Notice; solicitation of comments.",
+      "comments_close": "2026-12-03",
+      "dockets": [
+        "GN Docket No. 25-59",
+        "DA 26-1248",
+        "FR ID 378982"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23905/wireless-telecommunications-bureau-seeks-comment-on-whether-proposed-upper-c-band-relocation",
+      "score": 45,
+      "tier": "Medium",
+      "reasons": [
+        [
+          30,
+          "Abstract repeatedly discusses space (4 mentions)"
+        ],
+        [
+          15,
+          "Sustainability/safety terms: spectrum, licensees"
+        ]
+      ],
+      "first_seen": "2026-11-24",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-23990": {
+      "key": "fr-2026-23990",
+      "source": "federal_register",
+      "document": "2026-23990",
+      "label": "Rule",
+      "title": "Control of Communicable Diseases; Foreign Quarantine",
+      "agencies": [
+        "Health and Human Services Department"
+      ],
+      "summary": "The Centers for Disease Control and Prevention (CDC), in the Department of Health and Human Services (HHS), is extending the expiration date of the interim final rule published on May 27, 2026. This interim final rule removes an exemption for lawful permanent residents from application of regulations implementing section 362 of the Public Health Service (PHS) Act, which authorizes the Secretary, acting through the CDC Director or other delegate, to suspend the introduction of persons from designated countries or places, if required, in the interest of public health.",
+      "latest_date": "2026-11-25",
+      "latest_text": "Notification; extension of interim final rule--expiration date.",
+      "comments_close": "",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23990/control-of-communicable-diseases-foreign-quarantine",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-11-25",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24013": {
+      "key": "fr-2026-24013",
+      "source": "federal_register",
+      "document": "2026-24013",
+      "label": "Rule",
+      "title": "Auction of Flexible-Use Licenses in the Upper C-Band for Next-Generation Wireless Services; Notice and Filing Requirements, Minimum Opening Bids, Upfront Payments, and Other Procedures for Auction 115; Bidding Scheduled To Begin April 27, 2027",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "This document summarizes the procedures, deadlines, upfront payment, and minimum opening bid amounts adopted in the Auction 115 Procedures Public Notice for the Federal Communications Commission's (Commission) upcoming auction of 3,248 new flexible-use licenses in the 3.98-4.14 GHz portion of the Upper C-band. The Auction 115 Procedures Public Notice summarized here provides details regarding the procedures, terms, conditions, dates, and deadlines governing participation in Auction 115 bidding, as well as an overview of the post-auction application and payment processes.",
+      "latest_date": "2026-11-25",
+      "latest_text": "Final action; requirements and procedures.",
+      "comments_close": "",
+      "dockets": [
+        "AU Docket No. 26-191",
+        "DA 26-1219",
+        "FR ID 378621"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-24013/auction-of-flexible-use-licenses-in-the-upper-c-band-for-next-generation-wireless-services-notice",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-11-25",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24014": {
+      "key": "fr-2026-24014",
+      "source": "federal_register",
+      "document": "2026-24014",
+      "label": "Notice",
+      "title": "Informal Working Group 1 (IWG-1), Informal Working Group 2 (IWG-2), Informal Working Group 3 (IWG-3), and Informal Working Group 4 (IWG-4) of the 2027 World Radiocommunication Conference Advisory Committee (WRC-27 Advisory Committee) Schedule Their Meetings",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "This notice advises interested persons that Informal Working Group 1 (IWG-1), Informal Working Group 2 (IWG-2,) Informal Working Group 3 (IWG-3,) and Informal Working Group 4 (IWG-4) of the 2027 World Radiocommunication Conference Advisory Committee (WRC-27 Advisory Committee) have scheduled meetings as set forth below. The meetings are open to the public. The meetings are open to the public. Attendees may join via Microsoft Teams (see details, infra). The upcoming Informal Working Group (IWG) meetings in December 2026, January 2027, and February 2027 will focus on developing proposals for future agenda items at the 2027 World Radiocommunication Conference. The full WRC-27 Advisory Committee will meet in the Spring of 2027 to consider items discussed at the upcoming IWG meetings.",
+      "latest_date": "2026-11-25",
+      "latest_text": "Notice.",
+      "comments_close": "",
+      "dockets": [
+        "OIA Docket No. 24-30",
+        "FR ID 379148"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-24014/informal-working-group-1-iwg-1-informal-working-group-2-iwg-2-informal-working-group-3-iwg-3-and",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “meetings”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-11-25",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24096": {
+      "key": "fr-2026-24096",
+      "source": "federal_register",
+      "document": "2026-24096",
+      "label": "Notice",
+      "title": "Agency Information Collection Activities: Requests for Comments; Clearance of Renewed Approval of Information Collection: Experimental Permits for Reusable Suborbital Vehicles",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "summary": "In accordance with the Paperwork Reduction Act of 1995, FAA invites public to make public comments about our intention to request the Office of Management and Budget (OMB) approval to renew an information collection. The FAA collects information from applicants for experimental permits to determine whether they satisfy the requirements for obtaining an experimental permit.",
+      "latest_date": "2026-11-27",
+      "latest_text": "Notice and request for comments.",
+      "comments_close": "",
+      "dockets": [
+        "Docket No. FAA-2026-7591"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24096/agency-information-collection-activities-requests-for-comments-clearance-of-renewed-approval-of",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-11-26",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24125": {
+      "key": "fr-2026-24125",
+      "source": "federal_register",
+      "document": "2026-24125",
+      "label": "Rule",
+      "title": "Cost of Living Adjustment to Satellite Carrier Compulsory License Royalty Rates",
+      "agencies": [
+        "Library of Congress",
+        "Copyright Royalty Board"
+      ],
+      "summary": "The Copyright Royalty Judges (\"Judges\") announce a cost of living adjustment (\"COLA\") of 3.9% in the royalty rates satellite carriers pay for a compulsory license under the Copyright Act. The COLA is based on the change in the Consumer Price Index from October 2025 to September 2026.",
+      "latest_date": "2026-11-27",
+      "latest_text": "Final rule; cost of living adjustment.",
+      "comments_close": "",
+      "dockets": [
+        "Docket No. 26-CRB-0007-COLA SA (2027)"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24125/cost-of-living-adjustment-to-satellite-carrier-compulsory-license-royalty-rates",
+      "score": 43,
+      "tier": "Low",
+      "reasons": [
+        [
+          35,
+          "Title mentions “satellite”"
+        ],
+        [
+          -30,
+          "Title has a non-space context: “satellite carrier”, “royalty”"
+        ],
+        [
+          20,
+          "Abstract mentions “satellite”"
+        ],
+        [
+          10,
+          "Sustainability/safety terms: license"
+        ],
+        [
+          8,
+          "Binding rulemaking (rule)"
+        ]
+      ],
+      "first_seen": "2026-11-26",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24389": {
+      "key": "fr-2026-24389",
+      "source": "federal_register",
+      "document": "2026-24389",
+      "label": "Notice",
+      "title": "Name of Information Collection: Generic Clearance for NASA Citizen Science and Crowdsourcing Projects",
+      "agencies": [
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "NASA, as part of its continuing effort to reduce paperwork and respondent burden, under the Paperwork Reduction Act (PRA), invites the general public and other Federal agencies to take this opportunity to comment on proposed and/or continuing information collections.",
+      "latest_date": "2026-12-02",
+      "latest_text": "Notice of revision of a currently approved information collection.",
+      "comments_close": "2027-01-04",
+      "dockets": [
+        "NASA Document Number: 26-058"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24389/name-of-information-collection-generic-clearance-for-nasa-citizen-science-and-crowdsourcing-projects",
+      "score": 25,
+      "tier": "Low",
+      "reasons": [
+        [
+          35,
+          "Title mentions “nasa”"
+        ],
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          20,
+          "Abstract mentions “nasa”"
+        ]
+      ],
+      "first_seen": "2026-12-03",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24390": {
+      "key": "fr-2026-24390",
+      "source": "federal_register",
+      "document": "2026-24390",
+      "label": "Rule",
+      "title": "Air Plan Approval; Michigan; Redesignation of the Detroit, MI Area to Attainment of the 2015 Ozone Standards",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "summary": "The U.S. Environmental Protection Agency (EPA) is approving a request from the Michigan Department of Environment, Great Lakes, and Energy (EGLE) to redesignate the Detroit, Michigan area to attainment for the 2015 ozone National Ambient Air Quality Standards (NAAQS) because the request meets the statutory requirements for redesignation under the Clean Air Act (CAA). EGLE submitted this request on January 3, 2022, and submitted a supplement to this request on May 18, 2026. The EPA is also approving, as a revision to the Michigan State Implementation Plan (SIP), the State's updated maintenance plan for the 2015 ozone NAAQS through 2040 in the Detroit area, including motor vehicle emissions budgets for 2035 and 2040, for both volatile organic compounds (VOC) and oxides of nitrogen (NO<INF>X</INF>). The EPA is also finding these maintenance plan budgets adequate. Additionally, the EPA is adjusting the SIP submission and control measure implementation deadlines for certain Moderate requirements. Finally, the EPA is taking final agency action on an exceptional events request submitted by EGLE on April 15, 2026, and concurred on by the EPA on June 4, 2026.",
+      "latest_date": "2026-12-02",
+      "latest_text": "Final rule.",
+      "comments_close": "",
+      "dockets": [
+        "EPA-R05-OAR-2022-0004",
+        "FRL-13415-02-R5"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24390/air-plan-approval-michigan-redesignation-of-the-detroit-mi-area-to-attainment-of-the-2015-ozone",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-03",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24475": {
+      "key": "fr-2026-24475",
+      "source": "federal_register",
+      "document": "2026-24475",
+      "label": "Notice",
+      "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; NMFS Alaska Region Vessel Monitoring System (VMS) Program",
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "summary": "The Department of Commerce, in accordance with the Paperwork Reduction Act of 1995 (PRA), invites the general public and other Federal agencies to comment on proposed, and continuing information collections, which helps us assess the impact of our information collection requirements and minimize the public's reporting burden. The purpose of this notice is to allow for 60 days of public comment preceding submission of the collection to OMB.",
+      "latest_date": "2026-12-03",
+      "latest_text": "Notice of information collection, request for comment.",
+      "comments_close": "2027-02-01",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24475/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-12-04",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24503": {
+      "key": "fr-2026-24503",
+      "source": "federal_register",
+      "document": "2026-24503",
+      "label": "Notice",
+      "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Vessel Monitoring System (VMS) Requirements in Pacific Islands Fisheries",
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "summary": "The Department of Commerce, in accordance with the Paperwork Reduction Act of 1995 (PRA), invites the general public and other Federal agencies to comment on proposed, and continuing information collections, which helps us assess the impact of our information collection requirements and minimize the public's reporting burden. The purpose of this notice is to allow for 60 days of public comment preceding submission of the collection to OMB.",
+      "latest_date": "2026-12-03",
+      "latest_text": "Notice of information collection, request for comment.",
+      "comments_close": "2027-02-01",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24503/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-12-04",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24570": {
+      "key": "fr-2026-24570",
+      "source": "federal_register",
+      "document": "2026-24570",
+      "label": "Rule",
+      "title": "Reforming the High-Cost Program for an All-IP Future, Connect America Fund: A National Broadband Plan for our Future High-Cost Universal Support",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "In this document, the Federal Communications Commission (the Commission) extends the support term for Alternative Connect America Cost Model (A-CAM) I carriers by two years, through December 31, 2028, aligning their support term with those of Revised A-CAM I and A-CAM II carriers. The extension applies to nine companies, at the holding- company level, and will result in the continued provision of approximately $8 million in annual high-cost support.",
+      "latest_date": "2026-12-03",
+      "latest_text": "Final rule.",
+      "comments_close": "",
+      "dockets": [
+        "WC Docket Nos. 26-96, 10-90",
+        "FCC 26-79",
+        "FR ID 379912"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24570/reforming-the-high-cost-program-for-an-all-ip-future-connect-america-fund-a-national-broadband-plan",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-04",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24588": {
+      "key": "fr-2026-24588",
+      "source": "federal_register",
+      "document": "2026-24588",
+      "label": "Notice",
+      "title": "Order Renewing Temporary Denial of Export Privileges; Siberian Airlines d/b/a S7 Airlines, 633104, Russia, Novosibirskaya obl., g. Ob. prospekt Mozzherina, d. 10 ofis 201",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "summary": "",
+      "latest_date": "2026-12-04",
+      "latest_text": "",
+      "comments_close": "",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24588/order-renewing-temporary-denial-of-export-privileges-siberian-airlines-dba-s7-airlines-633104-russia",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-04",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24597": {
+      "key": "fr-2026-24597",
+      "source": "federal_register",
+      "document": "2026-24597",
+      "label": "Notice",
+      "title": "Privacy Act of 1974; System of Records",
+      "agencies": [
+        "Housing and Urban Development Department"
+      ],
+      "summary": "Pursuant to the provisions of the Privacy Act of 1974, as amended, the Department of Housing and Urban Development (HUD), Office of Single Family Program Development, is issuing a public notice of its intent to modify the system of records for the Single Family Housing Enterprise Data Warehouse (SFHEDW). The purpose of these modifications is to update the authority for maintenance of the systems, purpose, categories of individuals, categories of records, routine uses, record source categories, and policies and practices for retrieval of records.",
+      "latest_date": "2026-12-04",
+      "latest_text": "Notice of a modified system of records.",
+      "comments_close": "2027-01-04",
+      "dockets": [
+        "Docket No. FR-7106-N-43"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24597/privacy-act-of-1974-system-of-records",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “privacy act”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-12-04",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24634": {
+      "key": "fr-2026-24634",
+      "source": "federal_register",
+      "document": "2026-24634",
+      "label": "Rule",
+      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "summary": "The FAA is adopting a new airworthiness directive (AD) for all The Boeing Company Model 777-200, -200LR, -300, and -300ER series airplanes. This AD was prompted by a report of corrosion found on a satellite communications (SATCOM) high gain antenna adapter plate. This AD requires repetitive inspections for corrosion of the SATCOM high gain antenna adapter plate and applicable on-condition actions. The FAA is issuing this AD to address the unsafe condition on these products.",
+      "latest_date": "2026-12-04",
+      "latest_text": "Final rule.",
+      "comments_close": "",
+      "dockets": [
+        "Docket No. FAA-2026-0741",
+        "Project Identifier AD-2025-00817-T",
+        "Amendment 39-23533",
+        "AD 2026-24-09"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24634/airworthiness-directives-the-boeing-company-airplanes",
+      "score": 28,
+      "tier": "Low",
+      "reasons": [
+        [
+          20,
+          "Abstract mentions “satellite”"
+        ],
+        [
+          8,
+          "Binding rulemaking (rule)"
+        ]
+      ],
+      "first_seen": "2026-12-04",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24643": {
+      "key": "fr-2026-24643",
+      "source": "federal_register",
+      "document": "2026-24643",
+      "label": "Proposed Rule",
+      "title": "Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
+      "agencies": [
+        "Agriculture Department",
+        "Food and Nutrition Administration"
+      ],
+      "summary": "This rulemaking proposes changes to align Child Nutrition Program requirements with the goals of the Dietary Guidelines for Americans, 2025-2030. Several provisions emphasize providing more whole foods, promoting protein foods, limiting highly processed foods, and simplifying Program requirements in the National School Lunch Program and School Breakfast Program. Some proposals update requirements in the Child and Adult Care Food Program and Summer Food Service Program. The U.S. Department of Agriculture expects to issue a final rule in time for State and local Program operators to plan for implementation of some provisions in mid-2027; others would be phased in. Severability. If any provision of such section promulgated through a final rule, \"Child Nutrition Programs: Aligning Program Requirements with the 2025-2030 Dietary Guidelines for Americans,\" is held to be invalid or unenforceable by its terms, or as applied to any person or circumstances, it shall be severable and not affect the remainder thereof.",
+      "latest_date": "2026-12-04",
+      "latest_text": "Proposed rule with request for comments.",
+      "comments_close": "2027-01-04",
+      "dockets": [
+        "FNA-2026-0859"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24643/proposed-rule-child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-04",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24654": {
+      "key": "fr-2026-24654",
+      "source": "federal_register",
+      "document": "2026-24654",
+      "label": "Notice",
+      "title": "Endangered Species; File No. 29912",
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "summary": "Notice is hereby given that the Maine Department of Marine Resources, 32 Blossom Lane, Augusta, ME 04333 (Responsible Party: Sean Ledwin), has applied in due form for a permit to take Atlantic sturgeon (Acipenser oxyrinchus) and shortnose sturgeon (A. brevirostrum) for purposes of scientific research.",
+      "latest_date": "2026-12-04",
+      "latest_text": "Notice; receipt of application.",
+      "comments_close": "2027-01-04",
+      "dockets": [
+        "RTID 0648-XG210"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24654/endangered-species-file-no-29912",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-04",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24671": {
+      "key": "fr-2026-24671",
+      "source": "federal_register",
+      "document": "2026-24671",
+      "label": "Notice",
+      "title": "Foreign-Trade Zone (FTZ) 64, Notification of Proposed Production Activity; Sandvik Mining and Construction USA, LLC; (Rotary Drill Rigs); Alachua, Florida",
+      "agencies": [
+        "Commerce Department",
+        "Foreign-Trade Zones Board"
+      ],
+      "summary": "",
+      "latest_date": "2026-12-04",
+      "latest_text": "",
+      "comments_close": "",
+      "dockets": [
+        "B-147-2026"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24671/foreign-trade-zone-ftz-64-notification-of-proposed-production-activity-sandvik-mining-and",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-04",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24689": {
+      "key": "fr-2026-24689",
+      "source": "federal_register",
+      "document": "2026-24689",
+      "label": "Proposed Rule",
+      "title": "Air Plan Approval; Missouri; Redesignation of the Missouri portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "summary": "The U.S. Environmental Protection Agency (EPA) is proposing to approve the Missouri Department of Natural Resources' (MoDNR's) February 5, 2026, request to redesignate the Missouri portion of the St. Louis, MO-IL bi-state nonattainment area to attainment for the 2015 ozone National Ambient Air Quality Standards (NAAQS). The St. Louis area includes Boles Township of Franklin County, St. Charles County, Jefferson County, St. Louis County, and St. Louis City in Missouri, and Madison, Monroe, and St. Clair counties in Illinois. The EPA is also proposing to approve, as a revision to the Missouri State Implementation Plan (SIP), the State's plan for maintaining the 2015 ozone NAAQS through 2037 in the St. Louis area, including the 2023 and 2037 volatile organic compound (VOC) and oxides of nitrogen (NO<INF>X</INF>) motor vehicle emissions budgets (budgets) for the Missouri portion of the St. Louis area. The EPA is also initiating the adequacy process for these budgets.",
+      "latest_date": "2026-12-04",
+      "latest_text": "Proposed rule.",
+      "comments_close": "2027-01-04",
+      "dockets": [
+        "EPA-R07-OAR-2026-8054",
+        "FRL-13626-01-R7"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24689/air-plan-approval-missouri-redesignation-of-the-missouri-portion-of-the-st-louis-mo-il-area-to",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-04",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24774": {
+      "key": "fr-2026-24774",
+      "source": "federal_register",
+      "document": "2026-24774",
+      "label": "Notice",
+      "title": "Nordwind Airlines, Leningradskaya Str., Building 25, Office 27.28, Khimki City, 141402, Russia; Order Renewing Temporary Denial of Export Privileges",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "summary": "",
+      "latest_date": "2026-12-07",
+      "latest_text": "",
+      "comments_close": "",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24774/nordwind-airlines-leningradskaya-str-building-25-office-2728-khimki-city-141402-russia-order",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-05",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24820": {
+      "key": "fr-2026-24820",
+      "source": "federal_register",
+      "document": "2026-24820",
+      "label": "Notice",
+      "title": "Atlantic Highly Migratory Species; Exempted Fishing, Scientific Research, Display, and Shark Research Fishery Permits; Letters of Acknowledgement",
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "summary": "NMFS announces its intent to issue exempted fishing permits (EFPs), scientific research permits (SRPs), display permits, shark research fishery permits, and letters of acknowledgement (LOAs) for Atlantic highly migratory species (HMS) in 2027. NMFS also requests applications for the 2027 shark research fishery. EFPs, SRPs, display permits, and shark research fishery permits exempt permit holders from specific regulations for the purposes of scientific research, data collection, and public display, among other things. The shark research fishery provides fishery-dependent and biological data collection to support shark stock assessments and other NMFS research and management objectives. LOAs acknowledge that researchers are conducting scientific research activities on board a scientific research vessel. Generally, exempted fishing and related permits are valid from the date of issuance through the end of the calendar year for which they are issued, unless otherwise specified in the permit, subject to the terms and conditions of individual permits.",
+      "latest_date": "2026-12-08",
+      "latest_text": "Notice of intent; request for comments; request for applications.",
+      "comments_close": "2027-01-07",
+      "dockets": [
+        "RTID 0648-XG195"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24820/atlantic-highly-migratory-species-exempted-fishing-scientific-research-display-and-shark-research",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-08",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24828": {
+      "key": "fr-2026-24828",
+      "source": "federal_register",
+      "document": "2026-24828",
+      "label": "Notice",
+      "title": "Name of Information Collection: Generic Clearance for Improving Customer Experience (OMB Circular A-11, Section 280 Implementation)",
+      "agencies": [
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "NASA, as part of its continuing effort to reduce paperwork and respondent burden, under the Paperwork Reduction Act (PRA), invites the general public and other Federal agencies to take this opportunity to comment on proposed and/or continuing information collections.",
+      "latest_date": "2026-12-08",
+      "latest_text": "Notice of extension of an existing information collection.",
+      "comments_close": "2027-01-07",
+      "dockets": [
+        "NASA Document Number: 26-059"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24828/name-of-information-collection-generic-clearance-for-improving-customer-experience-omb-circular-a-11",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          20,
+          "Abstract mentions “nasa”"
+        ]
+      ],
+      "first_seen": "2026-12-08",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24845": {
+      "key": "fr-2026-24845",
+      "source": "federal_register",
+      "document": "2026-24845",
+      "label": "Rule",
+      "title": "American Security Drone Act of 2023; Unmanned Aircraft System (UAS) List of Associated Elements",
+      "agencies": [
+        "Federal Acquisition Security Council"
+      ],
+      "summary": "The American Security Drone Act of 2023 restricts the ability of Federal agencies and recipients of Federal funding to procure or operate an unmanned aircraft (UA) or associated elements (collectively \"unmanned aircraft system (UAS)\") manufactured or assembled by certain foreign entities. This interim rule establishes the list of items that constitute \"associated elements\" subject to the Act's restrictions, and so helps to ensure that no Federal funds are used to buy or operate UAS that pose national security risks.",
+      "latest_date": "2026-12-08",
+      "latest_text": "Interim rule; request for comments.",
+      "comments_close": "",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24845/american-security-drone-act-of-2023-unmanned-aircraft-system-uas-list-of-associated-elements",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-08",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24883": {
+      "key": "fr-2026-24883",
+      "source": "federal_register",
+      "document": "2026-24883",
+      "label": "Proposed Rule",
+      "title": "Ground Safety Requirements Exception for Commercial Sites Located on Federal Launch or Reentry Sites",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "summary": "FAA proposes to amend its commercial space launch and reentry licensing regulations to streamline the licensing process and reduce regulatory burden for license applicants. Specifically, FAA proposes adding an exception to FAA ground safety requirements for license applicants conducting licensed activities from certain commercial launch or reentry sites.",
+      "latest_date": "2026-12-08",
+      "latest_text": "Notice of proposed rulemaking (NPRM).",
+      "comments_close": "2027-01-07",
+      "dockets": [
+        "Docket No.: FAA-2026-9938",
+        "Notice No. 27-02"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24883/ground-safety-requirements-exception-for-commercial-sites-located-on-federal-launch-or-reentry-sites",
+      "score": 88,
+      "tier": "High",
+      "reasons": [
+        [
+          35,
+          "Title mentions “launch or reentry”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (3 mentions)"
+        ],
+        [
+          15,
+          "Sustainability/safety terms: licensing, license, licensed"
+        ],
+        [
+          8,
+          "Binding rulemaking (proposed rule)"
+        ]
+      ],
+      "first_seen": "2026-12-08",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24884": {
+      "key": "fr-2026-24884",
+      "source": "federal_register",
+      "document": "2026-24884",
+      "label": "Proposed Rule",
+      "title": "Population Exposure Analysis Burden Reducing Clarification",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "summary": "FAA proposes to amend its commercial space launch and reentry licensing regulations to streamline the licensing process and reduce regulatory burden for license applicants. Specifically, FAA proposes to clarify that the population exposure analysis required for a vehicle license application only needs to account for people who are members of the public.",
+      "latest_date": "2026-12-08",
+      "latest_text": "Notice of proposed rulemaking (NPRM).",
+      "comments_close": "2027-01-07",
+      "dockets": [
+        "Docket No.: FAA-2026-9939",
+        "Notice No. 27-03"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24884/population-exposure-analysis-burden-reducing-clarification",
+      "score": 43,
+      "tier": "Low",
+      "reasons": [
+        [
+          20,
+          "Abstract mentions “commercial space”, “launch and reentry”"
+        ],
+        [
+          15,
+          "Sustainability/safety terms: licensing, license"
+        ],
+        [
+          8,
+          "Binding rulemaking (proposed rule)"
+        ]
+      ],
+      "first_seen": "2026-12-08",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24964": {
+      "key": "fr-2026-24964",
+      "source": "federal_register",
+      "document": "2026-24964",
+      "label": "Notice",
+      "title": "Agency Information Collection Activities: Requests for Comments; Clearance of Renewed Approval of Information Collection: Experimental Permits for Reusable Suborbital Vehicles",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "summary": "The FAA is correcting a 60-day notice that was published on November 27, 2026. This document corrects the comment period. This correction is effective November 30, 2026. In the notice, the FAA inadvertently failed to cite that the comments are due 60 days after the publication in the Federal Register. In accordance with the Paperwork Reduction Act of 1995, FAA invites public to make public comments about our intention to request the Office of Management and Budget (OMB) approval to renew information collection. The FAA collects information from applicants for experimental permits to determine whether they satisfy the requirements for obtaining an experimental permit.",
+      "latest_date": "2026-12-09",
+      "latest_text": "CORRECTION of notice and request for comments.",
+      "comments_close": "2027-02-08",
+      "dockets": [
+        "Docket No. FAA-2026-7591"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24964/agency-information-collection-activities-requests-for-comments-clearance-of-renewed-approval-of",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-12-09",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-24985": {
+      "key": "fr-2026-24985",
+      "source": "federal_register",
+      "document": "2026-24985",
+      "label": "Rule",
+      "title": "Promoting Employee Accountability",
+      "agencies": [
+        "Personnel Management Office"
+      ],
+      "summary": "The Office of Personnel Management (OPM) is issuing final regulations to improve the accountability of employees for poor performance and misconduct by streamlining the administrative procedures used by agencies to take performance-based and adverse actions. This rule also promotes transparency regarding employee poor performance and misconduct by restricting agencies' ability to engage in settlement agreements that remove official documentation of performance or conduct detrimental to the efficiency of the service.",
+      "latest_date": "2026-12-09",
+      "latest_text": "Final rule.",
+      "comments_close": "",
+      "dockets": [
+        "Docket ID: OPM-2025-0012"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-09",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25000": {
+      "key": "fr-2026-25000",
+      "source": "federal_register",
+      "document": "2026-25000",
+      "label": "Rule",
+      "title": "Prediction Markets; Public Interest Determinations",
+      "agencies": [
+        "Commodity Futures Trading Commission"
+      ],
+      "summary": "The Commodity Futures Trading Commission (\"Commission\" or \"CFTC\") is amending its rules concerning event contract derivatives. The markets for these event contracts are commonly referred to as \"prediction markets.\" In particular, the Commission is adopting amendments to further specify the types of event contracts that may be subject to a determination that they are contrary to the public interest, such that they may not be listed for trading or accepted for clearing on or through a CFTC-registered entity, as provided in the Commodity Exchange Act (\"CEA\" or \"Act\"). The amendments set out factors the Commission would apply in that determination and conform the process for that determination to the CEA. The Commission also is adopting amendments to the procedure for the Commission's determination to enhance clarity and organization, as well as a definition of the term \"gaming\" and a rule regarding when event contracts \"involve\" an underlying activity.",
+      "latest_date": "2026-12-09",
+      "latest_text": "Final rule.",
+      "comments_close": "",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-09",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25014": {
+      "key": "fr-2026-25014",
+      "source": "federal_register",
+      "document": "2026-25014",
+      "label": "Notice",
+      "title": "Notice of Request for Clearance of a New Information Collection: Intermodal Freight Facilities Air-to-Truck and Mail Cargo Geospatial Data Update",
+      "agencies": [
+        "Transportation Department",
+        "Transportation Statistics Bureau"
+      ],
+      "summary": "In accordance with the requirements of section 3506(c)(2)(A) of the Paperwork Reduction Act of 1995, this notice announces the intention of BTS to request approval by the Office of Management and Budget (OMB) for the bureau to update the geospatial \"Intermodal Freight Facilities Air-to-Truck\" dataset for the legislatively mandated National Transportation Atlas Database (NTAD). This data collection will reach out to airport industry experts at 113 major U.S. airports (which collectively handled about 98 percent of U.S. air freight in 2024) to verify the location of intermodal facilities, mail transfer facilities, and the physical and operational characteristics of these facilities within respective airport boundaries. The updated information will be published on the NTAD: https://geodata.bts.gov/.",
+      "latest_date": "2026-12-10",
+      "latest_text": "Notice and request for comments.",
+      "comments_close": "2027-01-11",
+      "dockets": [
+        "Docket No. RITA-2026-0001"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25014/notice-of-request-for-clearance-of-a-new-information-collection-intermodal-freight-facilities",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25027": {
+      "key": "fr-2026-25027",
+      "source": "federal_register",
+      "document": "2026-25027",
+      "label": "Rule",
+      "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "summary": "In recognition of changes in the relationship between the United States and Syria, and to facilitate increased U.S. commercial engagement with Syria in support of U.S. economic and strategic interests, the Department of Commerce (Commerce) is issuing this final rule to ease export controls on Syria. This final rule removes Syria from Country Groups E and D:5 and adds Syria to Country Group B. As a result of these changes, items designated EAR99 (i.e., not listed on the Commerce Control List) will not require a license for export or reexport to Syria (unless they are controlled for another reason, such as a restricted end user or end use); arms embargo-related restrictions will be removed; and a greater number of license exceptions or portions of license exceptions will now be available for Syria. This final rule builds on the September 2, 2025 final rule, \"Relaxing Export Controls for Syria,\" that made changes to the Syria export control measures under the EAR, following Executive Order (E.O.) 14312 of June 30, 2025, in which the President waived certain restrictions on Syria. It also follows several related actions taken by the Department of State, including issuing a waiver of certain arms-related statutory restrictions on August 24, 2026, rescinding Syria's designation as a state sponsor of terrorism on August 24, 2026, and removing Syria from the list of countries subject to a policy of denial for the export of defense articles and defense services effective October 1, 20",
+      "latest_date": "2026-12-10",
+      "latest_text": "Final rule.",
+      "comments_close": "",
+      "dockets": [
+        "Docket No. 261204-0003"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25064": {
+      "key": "fr-2026-25064",
+      "source": "federal_register",
+      "document": "2026-25064",
+      "label": "Proposed Rule",
+      "title": "Satellite Spectrum Abundance; Spectrum Abundance for Weird Space Stuff",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "In the document, the Federal Communications Commission (Commission or we) proposes and seeks comment on ways to free up 1,450 megahertz of spectrum in the Ku- and Ka- bands, along with 138.25 gigahertz in the D-band, for more intensive satellite communications. We also seek comment on adopting new allocations and technical rules for the inter-satellite service across several bands. In Commission also seeks comment on three new bands spanning thousands of megahertz that might be able to be used to control spacecraft: 2360-2395 MHz; 13.25-13.4 GHz; 100-300 GHz. We also seek comment on additional frequency bands that could be made available for communications in support of emergent space operations.",
+      "latest_date": "2026-12-10",
+      "latest_text": "Proposed rule.",
+      "comments_close": "2027-02-08",
+      "dockets": [
+        "SB Docket Nos. 25-180 and 26-54",
+        "FCC 26-65",
+        "FR ID 378744"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25064/satellite-spectrum-abundance-spectrum-abundance-for-weird-space-stuff",
+      "score": 83,
+      "tier": "High",
+      "reasons": [
+        [
+          35,
+          "Title mentions “satellite”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (4 mentions)"
+        ],
+        [
+          10,
+          "Sustainability/safety terms: spectrum"
+        ],
+        [
+          8,
+          "Binding rulemaking (proposed rule)"
+        ]
+      ],
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25106": {
+      "key": "fr-2026-25106",
+      "source": "federal_register",
+      "document": "2026-25106",
+      "label": "Notice",
+      "title": "Information Collection; Certified Cost or Pricing Data and Data Other Than Certified Cost or Pricing Data",
+      "agencies": [
+        "Management and Budget Office",
+        "Federal Procurement Policy Office",
+        "Defense Department",
+        "General Services Administration",
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "In accordance with the Paperwork Reduction Act of 1995 and OMB regulations, OFPP, DoD, GSA, and NASA invite the public to comment on an extension concerning certified cost or pricing data and data other than certified cost or pricing data. OFPP, DoD, GSA, and NASA invite comments on: whether the proposed collection of information is necessary for the proper performance of the functions of Federal Government acquisitions, including whether the information will have practical utility; the accuracy of the estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including the use of automated collection techniques or other forms of information technology. OMB has approved this information collection for use through April 30, 2027. OFPP, DoD, GSA, and NASA propose that OMB extend its approval for use for three additional years beyond the current expiration date.",
+      "latest_date": "2026-12-10",
+      "latest_text": "Notice and request for comments.",
+      "comments_close": "2027-02-08",
+      "dockets": [
+        "OMB Control No. 9000-0013",
+        "Docket No. 2026-0364",
+        "Sequence No. 1"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25106/information-collection-certified-cost-or-pricing-data-and-data-other-than-certified-cost-or-pricing",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (3 mentions)"
+        ]
+      ],
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25107": {
+      "key": "fr-2026-25107",
+      "source": "federal_register",
+      "document": "2026-25107",
+      "label": "Notice",
+      "title": "Information Collection; Federal Acquisition Regulation Part 3: Improper Business Practices and Personal Conflicts of Interest",
+      "agencies": [
+        "Management and Budget Office",
+        "Federal Procurement Policy Office",
+        "Defense Department",
+        "General Services Administration",
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "In accordance with the Paperwork Reduction Act of 1995 and OMB regulations, OFPP, DoD, GSA, and NASA invite the public to comment on an extension concerning Federal Acquisition Regulation part 3, Improper Business Practices and Personal Conflicts of Interest. OFPP, DoD, GSA, and NASA invite comments on: whether the proposed collection of information is necessary for the proper performance of the functions of Federal Government acquisitions, including whether the information will have practical utility; the accuracy of the estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including the use of automated collection techniques or other forms of information technology. OMB has approved this information collection for use through May 31, 2027. OFPP, DoD, GSA, and NASA propose that OMB extend its approval for use for three additional years beyond the current expiration date.",
+      "latest_date": "2026-12-10",
+      "latest_text": "Notice and request for comments.",
+      "comments_close": "2027-02-08",
+      "dockets": [
+        "OMB Control No. 9000-0018",
+        "Docket No. 2026-0365",
+        "Sequence No. 1"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25107/information-collection-federal-acquisition-regulation-part-3-improper-business-practices-and",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”, “federal acquisition regulation”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (3 mentions)"
+        ]
+      ],
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25108": {
+      "key": "fr-2026-25108",
+      "source": "federal_register",
+      "document": "2026-25108",
+      "label": "Notice",
+      "title": "Information Collection; Place of Performance",
+      "agencies": [
+        "Management and Budget Office",
+        "Federal Procurement Policy Office",
+        "Defense Department",
+        "General Services Administration",
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "In accordance with the Paperwork Reduction Act of 1995 and OMB regulations, OFPP, DoD, GSA, and NASA invite the public to comment on an extension concerning place of performance. OFPP, DoD, GSA, and NASA invite comments on: whether the proposed collection of information is necessary for the proper performance of the functions of Federal Government acquisitions, including whether the information will have practical utility; the accuracy of the estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including the use of automated collection techniques or other forms of information technology. OMB has approved this information collection for use through May 31, 2027. OFPP, DoD, GSA, and NASA propose that OMB extend its approval for use for three additional years beyond the current expiration date.",
+      "latest_date": "2026-12-10",
+      "latest_text": "Notice and request for comments.",
+      "comments_close": "2027-02-08",
+      "dockets": [
+        "OMB Control No. 9000-0047",
+        "Docket No. 2026-0366",
+        "Sequence No. 1"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25108/information-collection-place-of-performance",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (3 mentions)"
+        ]
+      ],
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25109": {
+      "key": "fr-2026-25109",
+      "source": "federal_register",
+      "document": "2026-25109",
+      "label": "Notice",
+      "title": "Information Collection; Certain Federal Acquisition Regulation Part 36 Construction Contract Requirements",
+      "agencies": [
+        "Management and Budget Office",
+        "Federal Procurement Policy Office",
+        "Defense Department",
+        "General Services Administration",
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "In accordance with the Paperwork Reduction Act of 1995 and OMB regulations, OFPP, DoD, GSA, and NASA invite the public to comment on an extension concerning certain Federal Acquisition Regulation (FAR) part 36 construction contract requirements. OFPP, DoD, GSA, and NASA invite comments on: whether the proposed collection of information is necessary for the proper performance of the functions of Federal Government acquisitions, including whether the information will have practical utility; the accuracy of the estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including the use of automated collection techniques or other forms of information technology. OMB has approved this information collection for use through April 30, 2027. OFPP, DoD, GSA, and NASA propose that OMB extend its approval for use for three additional years beyond the current expiration date.",
+      "latest_date": "2026-12-10",
+      "latest_text": "Notice and request for comments.",
+      "comments_close": "2027-02-08",
+      "dockets": [
+        "OMB Control No. 9000-0064",
+        "Docket No. 2026-0367",
+        "Sequence No. 1"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25109/information-collection-certain-federal-acquisition-regulation-part-36-construction-contract",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”, “federal acquisition regulation”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (3 mentions)"
+        ]
+      ],
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25110": {
+      "key": "fr-2026-25110",
+      "source": "federal_register",
+      "document": "2026-25110",
+      "label": "Notice",
+      "title": "Information Collection; Certain Federal Acquisition Regulation Part 22 Labor Requirements",
+      "agencies": [
+        "Management and Budget Office",
+        "Federal Procurement Policy Office",
+        "Defense Department",
+        "General Services Administration",
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "In accordance with the Paperwork Reduction Act of 1995 and OMB regulations, OFPP, DoD, GSA, and NASA invite the public to comment on an extension concerning certain Federal Acquisition Regulation (FAR) part 22 labor requirements. OFPP, DoD, GSA, and NASA invite comments on: whether the proposed collection of information is necessary for the proper performance of the functions of Federal Government acquisitions, including whether the information will have practical utility; the accuracy of the estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including the use of automated collection techniques or other forms of information technology. OMB has approved this information collection for use through May 31, 2027. OFPP, DoD, GSA, and NASA propose that OMB extend its approval for use for three additional years beyond the current expiration date.",
+      "latest_date": "2026-12-10",
+      "latest_text": "Notice and request for comments.",
+      "comments_close": "2027-02-08",
+      "dockets": [
+        "OMB Control No. 9000-0066",
+        "Docket No. 2026-0370",
+        "Sequence No. 1"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25110/information-collection-certain-federal-acquisition-regulation-part-22-labor-requirements",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”, “federal acquisition regulation”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (3 mentions)"
+        ]
+      ],
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25111": {
+      "key": "fr-2026-25111",
+      "source": "federal_register",
+      "document": "2026-25111",
+      "label": "Notice",
+      "title": "Information Collection; Small Business Size Rerepresentation",
+      "agencies": [
+        "Management and Budget Office",
+        "Federal Procurement Policy Office",
+        "Defense Department",
+        "General Services Administration",
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "In accordance with the Paperwork Reduction Act of 1995 and OMB regulations, OFPP, DoD, GSA, and NASA invite the public to comment on an extension concerning small business size rerepresentation. OFPP, DoD, GSA, and NASA invite comments on: whether the proposed collection of information is necessary for the proper performance of the functions of Federal Government acquisitions, including whether the information will have practical utility; the accuracy of the estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including the use of automated collection techniques or other forms of information technology. OMB has approved this information collection for use through May 31, 2027. OFPP, DoD, GSA, and NASA propose that OMB extend its approval for use for three additional years beyond the current expiration date.",
+      "latest_date": "2026-12-10",
+      "latest_text": "Notice and request for comments.",
+      "comments_close": "2027-02-08",
+      "dockets": [
+        "OMB Control No. 9000-0163",
+        "Docket No. 2026-0369",
+        "Sequence No. 1"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25111/information-collection-small-business-size-rerepresentation",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (3 mentions)"
+        ]
+      ],
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25112": {
+      "key": "fr-2026-25112",
+      "source": "federal_register",
+      "document": "2026-25112",
+      "label": "Notice",
+      "title": "Information Collection; Implementation of Federal Acquisition Supply Chain Security Act (FASCSA) Orders",
+      "agencies": [
+        "Management and Budget Office",
+        "Federal Procurement Policy Office",
+        "Defense Department",
+        "General Services Administration",
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "In accordance with the Paperwork Reduction Act of 1995 and OMB regulations, OFPP, DoD, GSA, and NASA invite the public to comment on an extension concerning the implementation of the Federal Acquisition Supply Chain Security Act (FASCSA) orders. OFPP, DoD, GSA, and NASA invite comments on: whether the proposed collection of information is necessary for the proper performance of the functions of Federal Government acquisitions, including whether the information will have practical utility; the accuracy of the estimate of the burden of the proposed information collection; ways to enhance the quality, utility, and clarity of the information to be collected; and ways to minimize the burden of the information collection on respondents, including the use of automated collection techniques or other forms of information technology. OMB has approved this information collection for use through April 30, 2027. OFPP, DoD, GSA, and NASA propose that OMB extend its approval for use for three additional years beyond the current expiration date.",
+      "latest_date": "2026-12-10",
+      "latest_text": "Notice and request for comments.",
+      "comments_close": "2027-02-08",
+      "dockets": [
+        "OMB Control No. 9000-0205",
+        "Docket No. 2026-0368",
+        "Sequence No. 1"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25112/information-collection-implementation-of-federal-acquisition-supply-chain-security-act-fascsa-orders",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (3 mentions)"
+        ]
+      ],
+      "first_seen": "2026-12-10",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25181": {
+      "key": "fr-2026-25181",
+      "source": "federal_register",
+      "document": "2026-25181",
+      "label": "Rule",
+      "title": "Procedures for Implementing the Freedom of Information Act (FOIA)",
+      "agencies": [
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "NASA is revising its regulations implementing the Freedom of Information Act (FOIA) to update procedural provisions, clarify existing requirements, and remove outdated, unnecessary, or duplicative regulatory text. The revisions address general policy, proactive disclosures, requirements for making and describing records requests, timing and processing of requests, responses to requests, business information procedures, administrative appeals, and the responsibilities of the General Counsel and Inspector General. These revisions streamline and improve clarity for requesters and Agency personnel, and better align NASA's FOIA regulations with current statutory requirements, government-wide guidance, and deregulatory priorities, while preserving the substantive rights and obligations established by FOIA.",
+      "latest_date": "2026-12-11",
+      "latest_text": "Direct final rule.",
+      "comments_close": "2027-01-11",
+      "dockets": [
+        "NASA Document Number: NASA-26-060",
+        "NASA Docket Number: NASA-2026-0496"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25181/procedures-for-implementing-the-freedom-of-information-act-foia",
+      "score": 43,
+      "tier": "Low",
+      "reasons": [
+        [
+          15,
+          "Issuing agency is space-focused"
+        ],
+        [
+          20,
+          "Abstract mentions “nasa”"
+        ],
+        [
+          8,
+          "Binding rulemaking (rule)"
+        ]
+      ],
+      "first_seen": "2026-12-11",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25193": {
+      "key": "fr-2026-25193",
+      "source": "federal_register",
+      "document": "2026-25193",
+      "label": "Rule",
+      "title": "Special Conditions: Teledyne Controls, LLC., Boeing Model 757-200, -200CB, -200PF, -300. Airplanes; Electronic System Security Protection From Unauthorized External Access",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "summary": "These special conditions are issued for Boeing Model 757-200, -200CB, -200PF, -300, airplanes. These airplanes, as modified by Teledyne Controls, LLC., will have a novel or unusual design feature when compared to the state of technology envisioned in the airworthiness standards for transport-category airplanes. This design feature is the installation of a digital systems architecture that will allow increased connectivity to and access from external network sources, (e.g., operator networks, wireless devices, internet connectivity, service provider satellite communications, electronic flight bags, etc.) to the airplane's previously isolated electronic assets (networks, systems, and databases). The applicable airworthiness regulations do not contain adequate or appropriate safety standards for this design feature. These special conditions contain the additional safety standards that the Administrator considers necessary to establish a level of safety equivalent to that established by the existing airworthiness standards.",
+      "latest_date": "2026-12-11",
+      "latest_text": "Final special conditions; request for comments.",
+      "comments_close": "2027-01-25",
+      "dockets": [
+        "Docket No. FAA-2026-12905",
+        "Special Conditions No. 25-899-SC"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25193/special-conditions-teledyne-controls-llc-boeing-model-757-200--200cb--200pf--300-airplanes",
+      "score": 28,
+      "tier": "Low",
+      "reasons": [
+        [
+          20,
+          "Abstract mentions “satellite”"
+        ],
+        [
+          8,
+          "Binding rulemaking (rule)"
+        ]
+      ],
+      "first_seen": "2026-12-11",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25281": {
+      "key": "fr-2026-25281",
+      "source": "federal_register",
+      "document": "2026-25281",
+      "label": "Proposed Rule",
+      "title": "Eliminating Accessibility Barriers",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "In this document, the Federal Communications Commission (FCC or Commission) proposes to modernize its communications accessibility rules. The Commission seeks comment on proposals for ensuring that the rules are technology-neutral and forward-looking, reflect the current marketplace, and provide flexibility for developers to innovate and incorporate accessibility. The Commission also seeks comment on any marketplace barriers that impede accessibility, opportunities for improving communications accessibility and usability, and specific barriers to accessibility that have been identified in other Commission proceedings.",
+      "latest_date": "2026-12-11",
+      "latest_text": "Proposed rule.",
+      "comments_close": "2027-02-09",
+      "dockets": [
+        "CG Docket Nos. 10-213, 03-123 and GN Docket No. 21-140",
+        "FCC 26-76",
+        "FR ID 381159"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25281/eliminating-accessibility-barriers",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-11",
+      "status": "new",
+      "in_matrix": ""
     }
   }
 }
