@@ -114747,6 +114747,105 @@
       "first_seen": "2026-12-10",
       "status": "new",
       "in_matrix": ""
+    },
+    "fr-2026-25181": {
+      "key": "fr-2026-25181",
+      "source": "federal_register",
+      "document": "2026-25181",
+      "label": "Rule",
+      "title": "Procedures for Implementing the Freedom of Information Act (FOIA)",
+      "agencies": [
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "NASA is revising its regulations implementing the Freedom of Information Act (FOIA) to update procedural provisions, clarify existing requirements, and remove outdated, unnecessary, or duplicative regulatory text. The revisions address general policy, proactive disclosures, requirements for making and describing records requests, timing and processing of requests, responses to requests, business information procedures, administrative appeals, and the responsibilities of the General Counsel and Inspector General. These revisions streamline and improve clarity for requesters and Agency personnel, and better align NASA's FOIA regulations with current statutory requirements, government-wide guidance, and deregulatory priorities, while preserving the substantive rights and obligations established by FOIA.",
+      "latest_date": "2026-12-11",
+      "latest_text": "Direct final rule.",
+      "comments_close": "2027-01-11",
+      "dockets": [
+        "NASA Document Number: NASA-26-060",
+        "NASA Docket Number: NASA-2026-0496"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25181/procedures-for-implementing-the-freedom-of-information-act-foia",
+      "score": 43,
+      "tier": "Low",
+      "reasons": [
+        [
+          15,
+          "Issuing agency is space-focused"
+        ],
+        [
+          20,
+          "Abstract mentions “nasa”"
+        ],
+        [
+          8,
+          "Binding rulemaking (rule)"
+        ]
+      ],
+      "first_seen": "2026-12-11",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25193": {
+      "key": "fr-2026-25193",
+      "source": "federal_register",
+      "document": "2026-25193",
+      "label": "Rule",
+      "title": "Special Conditions: Teledyne Controls, LLC., Boeing Model 757-200, -200CB, -200PF, -300. Airplanes; Electronic System Security Protection From Unauthorized External Access",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "summary": "These special conditions are issued for Boeing Model 757-200, -200CB, -200PF, -300, airplanes. These airplanes, as modified by Teledyne Controls, LLC., will have a novel or unusual design feature when compared to the state of technology envisioned in the airworthiness standards for transport-category airplanes. This design feature is the installation of a digital systems architecture that will allow increased connectivity to and access from external network sources, (e.g., operator networks, wireless devices, internet connectivity, service provider satellite communications, electronic flight bags, etc.) to the airplane's previously isolated electronic assets (networks, systems, and databases). The applicable airworthiness regulations do not contain adequate or appropriate safety standards for this design feature. These special conditions contain the additional safety standards that the Administrator considers necessary to establish a level of safety equivalent to that established by the existing airworthiness standards.",
+      "latest_date": "2026-12-11",
+      "latest_text": "Final special conditions; request for comments.",
+      "comments_close": "2027-01-25",
+      "dockets": [
+        "Docket No. FAA-2026-12905",
+        "Special Conditions No. 25-899-SC"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25193/special-conditions-teledyne-controls-llc-boeing-model-757-200--200cb--200pf--300-airplanes",
+      "score": 28,
+      "tier": "Low",
+      "reasons": [
+        [
+          20,
+          "Abstract mentions “satellite”"
+        ],
+        [
+          8,
+          "Binding rulemaking (rule)"
+        ]
+      ],
+      "first_seen": "2026-12-11",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25281": {
+      "key": "fr-2026-25281",
+      "source": "federal_register",
+      "document": "2026-25281",
+      "label": "Proposed Rule",
+      "title": "Eliminating Accessibility Barriers",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "In this document, the Federal Communications Commission (FCC or Commission) proposes to modernize its communications accessibility rules. The Commission seeks comment on proposals for ensuring that the rules are technology-neutral and forward-looking, reflect the current marketplace, and provide flexibility for developers to innovate and incorporate accessibility. The Commission also seeks comment on any marketplace barriers that impede accessibility, opportunities for improving communications accessibility and usability, and specific barriers to accessibility that have been identified in other Commission proceedings.",
+      "latest_date": "2026-12-11",
+      "latest_text": "Proposed rule.",
+      "comments_close": "2027-02-09",
+      "dockets": [
+        "CG Docket Nos. 10-213, 03-123 and GN Docket No. 21-140",
+        "FCC 26-76",
+        "FR ID 381159"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25281/eliminating-accessibility-barriers",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-11",
+      "status": "new",
+      "in_matrix": ""
     }
   }
 }
