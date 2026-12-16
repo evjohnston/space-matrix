@@ -114914,6 +114914,76 @@
       "first_seen": "2026-12-15",
       "status": "new",
       "in_matrix": ""
+    },
+    "fr-2026-25557": {
+      "key": "fr-2026-25557",
+      "source": "federal_register",
+      "document": "2026-25557",
+      "label": "Notice",
+      "title": "Privacy Act of 1974; System of Records",
+      "agencies": [
+        "Defense Department"
+      ],
+      "summary": "In accordance with the Privacy Act of 1974, the DoD is modifying and reissuing a current system of records titled, \"Personnel Vetting Records System,\" DUSDI 02-DoD. This system of records was originally established by the Defense Counterintelligence and Security Agency to collect and maintain records on personnel security, fitness, suitability, and credentialing processes, including application and questionnaire submission, investigations, adjudications, and continuous evaluation and vetting activities. DoD is converting the system of records to a DoD-wide system of records, to support all DoD components with Personnel Vetting (PV) mission responsibilities and authorities. The system ID is changing from DUSDI 02-DoD to DoD-0002 to classify it as a DoD-wide SORN. This system of records notice (SORN) is being updated to incorporate the DoD standard routine uses (A through J). The DoD is also modifying additional sections to improve clarity and reflect changes.",
+      "latest_date": "2026-12-16",
+      "latest_text": "Notice of a modified system of records.",
+      "comments_close": "2027-01-15",
+      "dockets": [
+        "Docket ID: DOD-2026-OS-2641"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25557/privacy-act-of-1974-system-of-records",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “privacy act”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-12-16",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25605": {
+      "key": "fr-2026-25605",
+      "source": "federal_register",
+      "document": "2026-25605",
+      "label": "Notice",
+      "title": "Sunshine Act Meetings; Open Commission Meeting Thursday, December 17, 2026",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "The Commission will consider a Notice of Proposed Rulemaking that would make 275 megahertz of spectrum in the 7125-7400 MHz (7 GHz) band available for full-power commercial licensed use via a system of competitive bidding. 2..................... OFFICE OF Title: Ensuring Satellite INTERNATIONAL Market Access AFFAIRS. Reciprocity (GN Docket No. 26-48) Summary: The Commission will consider a Notice of Proposed Rulemaking examining foreign regulatory measures that may disadvantage U.S.- licensed satellite operators seeking access to international markets. It seeks comment on potential responses to such measures, including whether to revisit the presumption of reciprocity in the Commission's framework for evaluating market access for foreign- licensed satellite operations.",
+      "latest_date": "2026-12-16",
+      "latest_text": "",
+      "comments_close": "",
+      "dockets": [
+        "FR ID 382490"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25605/sunshine-act-meetings-open-commission-meeting-thursday-december-17-2026",
+      "score": 15,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “sunshine act”, “meetings”"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (3 mentions)"
+        ],
+        [
+          15,
+          "Sustainability/safety terms: spectrum, licensed"
+        ]
+      ],
+      "first_seen": "2026-12-16",
+      "status": "new",
+      "in_matrix": ""
     }
   }
 }
