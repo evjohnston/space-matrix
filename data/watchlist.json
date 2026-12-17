@@ -114984,6 +114984,97 @@
       "first_seen": "2026-12-16",
       "status": "new",
       "in_matrix": ""
+    },
+    "fr-2026-25632": {
+      "key": "fr-2026-25632",
+      "source": "federal_register",
+      "document": "2026-25632",
+      "label": "Notice",
+      "title": "Hazardous Materials: Notice of Actions on Special Permits",
+      "agencies": [
+        "Transportation Department",
+        "Pipeline and Hazardous Materials Safety Administration"
+      ],
+      "summary": "In accordance with the procedures governing the application for, and the processing of, special permits from the Department of Transportation's Hazardous Material Regulations, notice is hereby given that the Office of Hazardous Materials Safety has granted or denied the application described herein.",
+      "latest_date": "2026-12-17",
+      "latest_text": "Notice of actions on special permit applications.",
+      "comments_close": "2027-01-19",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25632/hazardous-materials-notice-of-actions-on-special-permits",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “hazardous materials”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-12-17",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25633": {
+      "key": "fr-2026-25633",
+      "source": "federal_register",
+      "document": "2026-25633",
+      "label": "Notice",
+      "title": "Hazardous Materials: Notice of Applications for New Special Permits",
+      "agencies": [
+        "Transportation Department",
+        "Pipeline and Hazardous Materials Safety Administration"
+      ],
+      "summary": "In accordance with the procedures governing the application for, and the processing of, special permits from the Department of Transportation's Hazardous Material Regulations, notice is hereby given that the Office of Hazardous Materials Safety has received the application described herein.",
+      "latest_date": "2026-12-17",
+      "latest_text": "List of applications for special permits.",
+      "comments_close": "2027-01-19",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25633/hazardous-materials-notice-of-applications-for-new-special-permits",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “hazardous materials”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-12-17",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25670": {
+      "key": "fr-2026-25670",
+      "source": "federal_register",
+      "document": "2026-25670",
+      "label": "Notice",
+      "title": "Astronomy and Astrophysics Advisory Committee; Notice of Meeting",
+      "agencies": [
+        "National Science Foundation"
+      ],
+      "summary": "",
+      "latest_date": "2026-12-17",
+      "latest_text": "",
+      "comments_close": "",
+      "dockets": [],
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25670/astronomy-and-astrophysics-advisory-committee-notice-of-meeting",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “meeting”"
+        ]
+      ],
+      "first_seen": "2026-12-17",
+      "status": "new",
+      "in_matrix": ""
     }
   }
 }
