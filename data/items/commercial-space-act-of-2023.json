@@ -37,7 +37,9 @@
       "sponsor": "Rep. Babin, Brian [R-TX-36]",
       "law": "",
       "policy_area": "Science, Technology, Communications",
-      "committees": [],
+      "committees": [
+        "Science, Space, and Technology Committee"
+      ],
       "milestones": [
         "1000",
         "Intro-H"
