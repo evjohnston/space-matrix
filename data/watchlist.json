@@ -115075,6 +115075,135 @@
       "first_seen": "2026-12-17",
       "status": "new",
       "in_matrix": ""
+    },
+    "fr-2026-25770": {
+      "key": "fr-2026-25770",
+      "source": "federal_register",
+      "document": "2026-25770",
+      "label": "Rule",
+      "title": "Unleashing American Drone Dominance; Spectrum Rules and Policies for the Operation of Unmanned Aircraft Systems; Facilitating Opportunities for Advanced Air Mobility",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "In this document, the Federal Communications Commission (FCC or Commission) enables the 800 MHz Radiotelephone Service Cellular band to be used for unmanned aircraft systems (UAS or drones). Specifically, the Commission permits UAS airborne operations in the 800 MHz Cellular band, 824-849 MHz and 869-894 MHz spectrum range, by adopting rules modifying the Commission's existing rules prohibiting airborne operations in the band. The Commission also adds a footnote to the U.S. Table of Frequency Allocations permitting UAS to operate under the mobile service on a primary basis in the 800 MHz Cellular band.",
+      "latest_date": "2026-12-18",
+      "latest_text": "Final rule.",
+      "comments_close": "",
+      "dockets": [
+        "GN Docket No. 26-74",
+        "WT Docket Nos. 22-323 and 24-629",
+        "FCC 26-72",
+        "FR ID 381933"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25770/unleashing-american-drone-dominance-spectrum-rules-and-policies-for-the-operation-of-unmanned",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-18",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25771": {
+      "key": "fr-2026-25771",
+      "source": "federal_register",
+      "document": "2026-25771",
+      "label": "Notice",
+      "title": "Information Collection Being Reviewed by the Federal Communications Commission Under Delegated Authority",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "As part of its continuing effort to reduce paperwork burdens, and as required by the Paperwork Reduction Act (PRA) of 1995, the Federal Communications Commission (FCC or the Commission) invites the general public and other Federal agencies to take this opportunity to comment on the following information collection. Comments are requested concerning: whether the proposed collection of information is necessary for the proper performance of the functions of the Commission, including whether the information shall have practical utility; the accuracy of the Commission's burden estimate; ways to enhance the quality, utility, and clarity of the information collected; ways to minimize the burden of the collection of information on the respondents, including the use of automated collection techniques or other forms of information technology; and ways to further reduce the information collection burden on small business concerns with fewer than 25 employees. The FCC may not conduct or sponsor a collection of information unless it displays a currently valid control number. No person shall be subject to any penalty for failing to comply with a collection of information subject to the PRA that does not display a valid Office of Management and Budget (OMB) control number.",
+      "latest_date": "2026-12-18",
+      "latest_text": "Notice; request for comments.",
+      "comments_close": "2027-02-16",
+      "dockets": [
+        "OMB 3060-0922",
+        "FR ID 382818"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25771/information-collection-being-reviewed-by-the-federal-communications-commission-under-delegated",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-12-18",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25772": {
+      "key": "fr-2026-25772",
+      "source": "federal_register",
+      "document": "2026-25772",
+      "label": "Rule",
+      "title": "Upper C-Band (3.98-4.2 GHz); Expanding Flexible Use of the 3.7 to 4.2 GHz Band",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "The Federal Communications Commission (Commission) announces that the Office of Management and Budget (OMB) has approved the information collection requirements under OMB Control Number 3060-1338, as adopted in the Commission's Report and Order, Order of Proposed Modification, and Order on Reconsideration, FCC 26-46.",
+      "latest_date": "2026-12-18",
+      "latest_text": "Final rule; announcement of implementation date.",
+      "comments_close": "",
+      "dockets": [
+        "GN Docket Nos. 18-122 and 25-59",
+        "FCC 26-46",
+        "FR ID 382903"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25772/upper-c-band-398-42-ghz-expanding-flexible-use-of-the-37-to-42-ghz-band",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-12-18",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25791": {
+      "key": "fr-2026-25791",
+      "source": "federal_register",
+      "document": "2026-25791",
+      "label": "Notice",
+      "title": "Name of Information Collection: Generic Clearance for NASA Citizen Science and Crowdsourcing Projects; Correction.",
+      "agencies": [
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "NASA published a document in the Federal Register on December 2, 2026, concerning a revision of an information collection, as required by the Paperwork Reduction Act of 1995 (PRA).",
+      "latest_date": "2026-12-18",
+      "latest_text": "Notice of revision of a currently approved information collection; correction.",
+      "comments_close": "",
+      "dockets": [
+        "NASA Document Number: 26-061"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25791/name-of-information-collection-generic-clearance-for-nasa-citizen-science-and-crowdsourcing-projects",
+      "score": 25,
+      "tier": "Low",
+      "reasons": [
+        [
+          35,
+          "Title mentions “nasa”"
+        ],
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          20,
+          "Abstract mentions “nasa”"
+        ]
+      ],
+      "first_seen": "2026-12-18",
+      "status": "new",
+      "in_matrix": ""
     }
   }
 }
