@@ -115204,6 +115204,197 @@
       "first_seen": "2026-12-18",
       "status": "new",
       "in_matrix": ""
+    },
+    "fr-2026-25868": {
+      "key": "fr-2026-25868",
+      "source": "federal_register",
+      "document": "2026-25868",
+      "label": "Notice",
+      "title": "Information Collection Being Reviewed by the Federal Communications Commission Under Delegated Authority",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "As part of its continuing effort to reduce paperwork burdens, and as required by the Paperwork Reduction Act of 1995 (PRA), the Federal Communications Commission (FCC or Commission) invites the general public and other Federal agencies to take this opportunity to comment on the following information collections. Comments are requested concerning: whether the proposed collection of information is necessary for the proper performance of the functions of the Commission, including whether the information shall have practical utility; the accuracy of the Commission's burden estimate; ways to enhance the quality, utility, and clarity of the information collected; ways to minimize the burden of the collection of information on the respondents, including the use of automated collection techniques or other forms of information technology; and ways to further reduce the information collection burden on small business concerns with fewer than 25 employees. The FCC may not conduct or sponsor a collection of information unless it displays a currently valid Office of Management and Budget (OMB) control number. No person shall be subject to any penalty for failing to comply with a collection of information subject to the PRA that does not display a valid OMB control number.",
+      "latest_date": "2026-12-21",
+      "latest_text": "Notice and request for comments.",
+      "comments_close": "2027-02-19",
+      "dockets": [
+        "OMB 3060-1013",
+        "FR ID 383223"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25868/information-collection-being-reviewed-by-the-federal-communications-commission-under-delegated",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-12-19",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25902": {
+      "key": "fr-2026-25902",
+      "source": "federal_register",
+      "document": "2026-25902",
+      "label": "Rule",
+      "title": "International Traffic in Arms Regulations: U.S. Munitions List Categories IV and XV",
+      "agencies": [
+        "State Department"
+      ],
+      "summary": "In support of the President's Executive Order on Reforming Foreign Defense Sales To Improve Speed and Accountability, of April 9, 2025, the Department of State (the Department) issues this interim final rule (IFR) removing those items that no longer warrant designation on the U.S. Munitions List (USML), adding new license exemptions for certain space-related activities, clarifying and standardizing the regulatory text, and making limited additions to the USML. The changes in this IFR also address the public comments received in response to the proposed rule published on October 23, 2024.",
+      "latest_date": "2026-12-21",
+      "latest_text": "Interim final rule; request for comments.",
+      "comments_close": "",
+      "dockets": [
+        "Public Notice: 13177"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25902/international-traffic-in-arms-regulations-us-munitions-list-categories-iv-and-xv",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-19",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25903": {
+      "key": "fr-2026-25903",
+      "source": "federal_register",
+      "document": "2026-25903",
+      "label": "Rule",
+      "title": "Export Administration Regulations: Combined Space Reform (CSR)",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "summary": "This interim final rule (IFR) is a deregulatory action to advance the President's directives to strengthen U.S. leadership in space commerce, spur commercial innovation, and streamline federal regulations of the space sector. For example, The National Space Transportation Policy of August 20, 2026, directed the Departments of Commerce and State to modernize export rules so that U.S. space transportation capabilities can compete globally and collaborate more effectively with allies. Executive Order (E.O.) 14369 of December 18, 2025, \"Ensuring America's Space Superiority,\" called for bolstering the national security space architecture and expanding opportunities for U.S. industry to contribute to exploration, lunar and Mars programs, and emerging space markets. E.O. 14335 of August 13, 2025, \"Enabling Competition in the Commercial Space Industry,\" mandated that agencies reduce regulatory friction by removing unnecessary licensing burdens, streamlining authorization processes, and enabling a more competitive commercial launch environment. This IFR accomplishes these reforms by establishing appropriate controls under the Export Administration Regulations (EAR) for items removed by the Department of State from the U.S. Munitions List (USML), which will open export pathways for less-sensitive space items while maintaining strong protections for critical technologies (these portions of the IFR complement a Department of State IFR published elsewhere in this issue (International Traf",
+      "latest_date": "2026-12-21",
+      "latest_text": "Interim final rule with request for comments.",
+      "comments_close": "2027-02-19",
+      "dockets": [
+        "Docket No. 261113-0013"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
+      "score": 80,
+      "tier": "High",
+      "reasons": [
+        [
+          12,
+          "Title says “space” (ambiguous on its own)"
+        ],
+        [
+          30,
+          "Abstract repeatedly discusses space (9 mentions)"
+        ],
+        [
+          15,
+          "Title term confirmed as space-related by the summary, subjects or committee"
+        ],
+        [
+          15,
+          "Sustainability/safety terms: licensing, license"
+        ],
+        [
+          8,
+          "Binding rulemaking (rule)"
+        ]
+      ],
+      "first_seen": "2026-12-19",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25973": {
+      "key": "fr-2026-25973",
+      "source": "federal_register",
+      "document": "2026-25973",
+      "label": "Proposed Rule",
+      "title": "Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "In this document, the Federal Communications Commission (Commission) proposes to modernize rules for direct-to-device (D2D) over licensed spectrum. The proposals would update the Supplemental Coverage from Space (SCS) framework and harmonize SCS and Mobile Satellite Spectrum (MSS) rules. This Notice of Proposed Rulemaking (NPRM) proposes to make additional spectrum available for SCS and to introduce operational flexibility by eliminating burdensome SCS requirements. The NPRM maintains existing SCS satellite licensing requirements, seeks comment on allowing SCS operators to lease, assign, and transfer control of SCS licenses, and proposes and seeks comment on revised SCS technical rules. The NPRM also proposes to transition existing SCS authorizations to the modernized SCS framework and to establish D2D performance requirements for both SCS and MSS licenses.",
+      "latest_date": "2026-12-21",
+      "latest_text": "Proposed rule.",
+      "comments_close": "2027-03-22",
+      "dockets": [
+        "GN Docket Nos. 26-281, 23-65",
+        "FCC 26-71",
+        "FR ID 381937"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from",
+      "score": 70,
+      "tier": "High",
+      "reasons": [
+        [
+          12,
+          "Title says “space” (ambiguous on its own)"
+        ],
+        [
+          20,
+          "Abstract mentions “satellite”"
+        ],
+        [
+          15,
+          "Title term confirmed as space-related by the summary, subjects or committee"
+        ],
+        [
+          15,
+          "Sustainability/safety terms: licensed, spectrum, licensing"
+        ],
+        [
+          8,
+          "Binding rulemaking (proposed rule)"
+        ]
+      ],
+      "first_seen": "2026-12-19",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-25976": {
+      "key": "fr-2026-25976",
+      "source": "federal_register",
+      "document": "2026-25976",
+      "label": "Proposed Rule",
+      "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "In this document, the Federal Communications Commission (FCC or Commission) proposes rules that could lead to the auction of 25 megahertz of prime, mid-band spectrum in the 1675-1695 MHz and 2020- 2025 MHz bands, thereby harnessing the spectrum for advanced communications services, including flexible-use terrestrial networks, innovative direct-to-device operations, or a hybrid of both. This item expands on the Commission's 2019 Notice of Proposed Rulemaking proposing rules to reallocate the 1675-1680 MHz portion of the band for shared use between incumbent federal operations and new, non-federal flexible wireless operations. By proposing to make the 1675-1695 MHz and 2020-2025 MHz bands available through auction for terrestrial commercial use with a secondary Mobile Satellite Service (MSS) allocation for supplemental coverage from space, the Commission continues to facilitate maximum flexibility to ensure the best use of the spectrum.",
+      "latest_date": "2026-12-21",
+      "latest_text": "Proposed rule.",
+      "comments_close": "2027-02-19",
+      "dockets": [
+        "WT Docket Nos. 26-284 and 19-116",
+        "GN Docket No. 26-281",
+        "FCC 26-70",
+        "FR ID 382363"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25976/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz",
+      "score": 38,
+      "tier": "Low",
+      "reasons": [
+        [
+          20,
+          "Abstract mentions “satellite”"
+        ],
+        [
+          10,
+          "Sustainability/safety terms: spectrum"
+        ],
+        [
+          8,
+          "Binding rulemaking (proposed rule)"
+        ]
+      ],
+      "first_seen": "2026-12-19",
+      "status": "new",
+      "in_matrix": ""
     }
   }
 }
