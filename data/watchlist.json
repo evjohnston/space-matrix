@@ -115395,6 +115395,39 @@
       "first_seen": "2026-12-19",
       "status": "new",
       "in_matrix": ""
+    },
+    "fr-2026-26081": {
+      "key": "fr-2026-26081",
+      "source": "federal_register",
+      "document": "2026-26081",
+      "label": "Notice",
+      "title": "Name of Information Collection: Community Surveys on Noise From a Supersonic Plane",
+      "agencies": [
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "NASA, as part of its continuing effort to reduce paperwork and respondent burden, under the Paperwork Reduction Act (PRA), invites the general public and other Federal agencies to take this opportunity to comment on proposed and/or continuing information collections.",
+      "latest_date": "2026-12-22",
+      "latest_text": "Notice of new information collection.",
+      "comments_close": "2027-01-21",
+      "dockets": [
+        "NASA Document Number: 26-063"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26081/name-of-information-collection-community-surveys-on-noise-from-a-supersonic-plane",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          20,
+          "Abstract mentions “nasa”"
+        ]
+      ],
+      "first_seen": "2026-12-22",
+      "status": "new",
+      "in_matrix": ""
     }
   }
 }

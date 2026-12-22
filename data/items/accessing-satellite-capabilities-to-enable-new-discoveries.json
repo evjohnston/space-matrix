@@ -43,8 +43,8 @@
       "label": "S 3923 (119th Congress)",
       "title": "Weather Research and Forecasting Innovation Reauthorization Act of 2026",
       "introduced": "2026-02-25",
-      "latest_action_date": "2026-11-12",
-      "latest_action_text": "Held at the desk.",
+      "latest_action_date": "2026-12-21",
+      "latest_action_text": "Motion to reconsider laid on the table Agreed to without objection.",
       "cosponsors": 11,
       "sponsor": "Sen. Cruz, Ted [R-TX]",
       "law": "",
@@ -55,9 +55,40 @@
       "milestones": [
         "10000",
         "14000",
-        "17000"
+        "17000",
+        "8000"
       ],
       "actions": [
+        {
+          "date": "2026-12-21",
+          "type": "Floor",
+          "chamber": "House",
+          "text": "Motion to reconsider laid on the table Agreed to without objection."
+        },
+        {
+          "date": "2026-12-21",
+          "type": "Floor",
+          "chamber": "House",
+          "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote."
+        },
+        {
+          "date": "2026-12-21",
+          "type": "Floor",
+          "chamber": "House",
+          "text": "DEBATE - The House proceeded with forty minutes of debate on S. 3923."
+        },
+        {
+          "date": "2026-12-21",
+          "type": "Floor",
+          "chamber": "House",
+          "text": "Considered under suspension of the rules."
+        },
+        {
+          "date": "2026-12-21",
+          "type": "Floor",
+          "chamber": "House",
+          "text": "Mr. Babin moved to suspend the rules and pass the bill."
+        },
         {
           "date": "2026-11-12",
           "type": "Floor",
