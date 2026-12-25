@@ -115453,6 +115453,130 @@
       "first_seen": "2026-12-24",
       "status": "new",
       "in_matrix": ""
+    },
+    "fr-2026-26317": {
+      "key": "fr-2026-26317",
+      "source": "federal_register",
+      "document": "2026-26317",
+      "label": "Rule",
+      "title": "Schedule of Application Fees",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "In this document, the Federal Communications Commission (Commission) revises its Schedule of Application Fees to adjust for increases in the Consumer Price Index (CPI).",
+      "latest_date": "2026-12-28",
+      "latest_text": "Final rule.",
+      "comments_close": "",
+      "dockets": [
+        "MD Docket No. 20-270",
+        "FCC 26-85",
+        "FR ID 383042"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26317/schedule-of-application-fees",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-25",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-26325": {
+      "key": "fr-2026-26325",
+      "source": "federal_register",
+      "document": "2026-26325",
+      "label": "Notice",
+      "title": "Information Collection Being Reviewed by the Federal Communications Commission",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "As part of its continuing effort to reduce paperwork burdens, and as required by the Paperwork Reduction Act of 1995 (PRA), the Federal Communications Commission (FCC or Commission) invites the general public and other Federal agencies to take this opportunity to comment on the following information collections. Comments are requested concerning: whether the proposed collection of information is necessary for the proper performance of the functions of the Commission, including whether the information shall have practical utility; the accuracy of the Commission's burden estimate; ways to enhance the quality, utility, and clarity of the information collected; ways to minimize the burden of the collection of information on the respondents, including the use of automated collection techniques or other forms of information technology; and ways to further reduce the information collection burden on small business concerns with fewer than 25 employees.",
+      "latest_date": "2026-12-28",
+      "latest_text": "Notice and request for comments.",
+      "comments_close": "2027-01-27",
+      "dockets": [
+        "OMB 3060-1272",
+        "FR ID 383659"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26325/information-collection-being-reviewed-by-the-federal-communications-commission",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          -10,
+          "Abstract uses “space” in a non-space sense"
+        ]
+      ],
+      "first_seen": "2026-12-25",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-26349": {
+      "key": "fr-2026-26349",
+      "source": "federal_register",
+      "document": "2026-26349",
+      "label": "Notice",
+      "title": "Certification of Mississippi Capital Counsel Mechanism",
+      "agencies": [
+        "Justice Department"
+      ],
+      "summary": "Federal law makes certain procedural benefits available to States in federal habeas corpus review of capital cases, where the Attorney General certifies that the State has established a postconviction capital counsel mechanism satisfying chapter 154's requirements. The Attorney General certifies in this notice that Mississippi has such a mechanism, which was established on July 27, 2000.",
+      "latest_date": "2026-12-28",
+      "latest_text": "Notice.",
+      "comments_close": "",
+      "dockets": [
+        "Docket No. OLP184",
+        "AG Order No. 7378-2026"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26349/certification-of-mississippi-capital-counsel-mechanism",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-25",
+      "status": "new",
+      "in_matrix": ""
+    },
+    "fr-2026-26380": {
+      "key": "fr-2026-26380",
+      "source": "federal_register",
+      "document": "2026-26380",
+      "label": "Proposed Rule",
+      "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "summary": "In this document, the Federal Communications Commission (FCC or Commission) adopted a Fourth Notice of Proposed Rulemaking that seeks comment on a proposed framework to deauthorize unlicensed part 15 operations in the correctional facility context and on mechanisms to authorize the deployment of jamming solutions on unlicensed spectrum. To further develop the record, the Commission also seeks comment on application of jamming solutions to satellite communications. Finally, the Commission seeks comment on potential adjustments to wireless provider networks to provide additional safeguards for the implementation of jamming solutions, possible additional solutions provider compliance or monitoring obligations to protect authorized users, including public safety users, as well as an approach whereby the Commission would establish \"quiet zones\" in and around certain correctional facilities.",
+      "latest_date": "2026-12-28",
+      "latest_text": "Proposed rule.",
+      "comments_close": "2027-03-29",
+      "dockets": [
+        "GN Docket No. 13-111",
+        "FCC 26-80",
+        "FR ID 384315"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26380/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional",
+      "score": 38,
+      "tier": "Low",
+      "reasons": [
+        [
+          20,
+          "Abstract mentions “satellite”"
+        ],
+        [
+          10,
+          "Sustainability/safety terms: spectrum"
+        ],
+        [
+          8,
+          "Binding rulemaking (proposed rule)"
+        ]
+      ],
+      "first_seen": "2026-12-25",
+      "status": "new",
+      "in_matrix": ""
     }
   }
 }
