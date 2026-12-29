@@ -1,5 +1,18 @@
 [
   {
+    "id": "34229f42ff45",
+    "item_id": "accessing-satellite-capabilities-to-enable-new-discoveries",
+    "item_name": "Accessing Satellite Capabilities to Enable New Discoveries (ASCEND) Act",
+    "source": "congress:119-s-3923",
+    "field": "latest_action_text",
+    "old": "Motion to reconsider laid on the table Agreed to without objection.",
+    "new": "Presented to President.",
+    "summary": "S 3923 (119th Congress): Presented to President.",
+    "event_date": "2026-12-28",
+    "detected": "2026-12-29T14:56:25Z",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3923"
+  },
+  {
     "id": "8ba225b40402",
     "item_id": "accessing-satellite-capabilities-to-enable-new-discoveries",
     "item_name": "Accessing Satellite Capabilities to Enable New Discoveries (ASCEND) Act",
