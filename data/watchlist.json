@@ -115733,6 +115733,30 @@
       "first_seen": "2026-12-30",
       "status": "new",
       "in_matrix": ""
+    },
+    "fr-2026-26545": {
+      "key": "fr-2026-26545",
+      "source": "federal_register",
+      "document": "2026-26545",
+      "label": "Notice",
+      "title": "Certification of Texas Capital Counsel Mechanism",
+      "agencies": [
+        "Justice Department"
+      ],
+      "summary": "Federal law makes certain procedural benefits available to States in federal habeas corpus review of capital cases, where the Attorney General certifies that the State has established a postconviction capital counsel mechanism satisfying the requirements of chapter 154 of title 28. Exercising authority delegated by the Attorney General, the Assistant Attorney General for the Office of Legal Policy certifies in this notice that Texas has such a mechanism, which was established on August 2, 1999.",
+      "latest_date": "2026-12-30",
+      "latest_text": "Notice.",
+      "comments_close": "",
+      "dockets": [
+        "Docket No. OLP184"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26545/certification-of-texas-capital-counsel-mechanism",
+      "score": 0,
+      "tier": "Likely noise",
+      "reasons": [],
+      "first_seen": "2026-12-30",
+      "status": "new",
+      "in_matrix": ""
     }
   }
 }
