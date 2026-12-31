@@ -115757,6 +115757,44 @@
       "first_seen": "2026-12-30",
       "status": "new",
       "in_matrix": ""
+    },
+    "fr-2026-26650": {
+      "key": "fr-2026-26650",
+      "source": "federal_register",
+      "document": "2026-26650",
+      "label": "Notice",
+      "title": "Name of Information Collection: Evaluation Surveys for NASA STEM Gateway",
+      "agencies": [
+        "National Aeronautics and Space Administration"
+      ],
+      "summary": "NASA, as part of its continuing effort to reduce paperwork and respondent burden, invites the general public and other Federal agencies to take this opportunity to comment on proposed and/or continuing information collections, as required by the Paperwork Reduction Act (PRA) of 1995.",
+      "latest_date": "2026-12-31",
+      "latest_text": "Notice of Revision of a Currently Approved Collection.",
+      "comments_close": "2027-03-01",
+      "dockets": [
+        "NASA Document Number: 26-062",
+        "NASA Docket Number: NASA-2026-0529"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26650/name-of-information-collection-evaluation-surveys-for-nasa-stem-gateway",
+      "score": 25,
+      "tier": "Low",
+      "reasons": [
+        [
+          35,
+          "Title mentions “nasa”"
+        ],
+        [
+          -30,
+          "Title has a non-space context: “information collection”"
+        ],
+        [
+          20,
+          "Abstract mentions “nasa”"
+        ]
+      ],
+      "first_seen": "2026-12-31",
+      "status": "new",
+      "in_matrix": ""
     }
   }
 }
